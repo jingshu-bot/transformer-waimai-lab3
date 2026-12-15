@@ -1,0 +1,9 @@
+.venv/
+.cache/
+__pycache__/
+*.pyc
+.pptbuild/
+.codex-finalizer/
+*.zip
+*.log
+

@@ -1,0 +1,77 @@
+{
+  "config": {
+    "group": "A",
+    "name": "Full model",
+    "optimizer": "AdamW",
+    "dropout": 0.2,
+    "weight_decay": 0.01,
+    "positional": true,
+    "n_heads": 4,
+    "residual": true,
+    "layernorm": true,
+    "d_model": 64,
+    "d_ff": 128,
+    "n_layers": 2,
+    "max_len": 40,
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "epochs": 20,
+    "seed": 42,
+    "gradient_clip": 1.0
+  },
+  "best_epoch": 2,
+  "validation": {
+    "accuracy": 0.9039264828738512,
+    "precision": 0.8641025641025641,
+    "recall": 0.8446115288220551,
+    "f1": 0.8542458808618505,
+    "macro_precision": 0.8936374034887047,
+    "macro_recall": 0.8890977443609023,
+    "macro_f1": 0.8912973952595857,
+    "confusion_matrix": [
+      [
+        745,
+        53
+      ],
+      [
+        62,
+        337
+      ]
+    ],
+    "classification_report": {
+      "negative": {
+        "precision": 0.9231722428748451,
+        "recall": 0.9335839598997494,
+        "f1-score": 0.9283489096573209,
+        "support": 798.0
+      },
+      "positive": {
+        "precision": 0.8641025641025641,
+        "recall": 0.8446115288220551,
+        "f1-score": 0.8542458808618505,
+        "support": 399.0
+      },
+      "accuracy": 0.9039264828738512,
+      "macro avg": {
+        "precision": 0.8936374034887047,
+        "recall": 0.8890977443609023,
+        "f1-score": 0.8912973952595857,
+        "support": 1197.0
+      },
+      "weighted avg": {
+        "precision": 0.9034823499507515,
+        "recall": 0.9039264828738512,
+        "f1-score": 0.9036479000588309,
+        "support": 1197.0
+      }
+    },
+    "loss": 0.28470241256624634
+  },
+  "epochs_completed": 20,
+  "parameter_count": 333634,
+  "initial_common_parameter_sha256": "57c3deaa491cfaf16ced5df5ab0a231b110015679e08031a58ddd889ad4cd478",
+  "data_fingerprint": "04b7c5e6f575b2df7f6dfbd0c16eba3ff798fa93e278656958c364bf8cd18bb9",
+  "training_seconds": 10.308153200000106,
+  "peak_gpu_allocated_mb": 124.81201171875,
+  "test_evaluated": false
+}

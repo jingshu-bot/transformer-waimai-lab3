@@ -1,0 +1,77 @@
+{
+  "config": {
+    "group": "G",
+    "name": "No residual connections",
+    "optimizer": "AdamW",
+    "dropout": 0.2,
+    "weight_decay": 0.01,
+    "positional": true,
+    "n_heads": 4,
+    "residual": false,
+    "layernorm": true,
+    "d_model": 128,
+    "d_ff": 256,
+    "n_layers": 2,
+    "max_len": 40,
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "epochs": 20,
+    "seed": 42,
+    "gradient_clip": 1.0
+  },
+  "best_epoch": 1,
+  "validation": {
+    "accuracy": 0.8989139515455304,
+    "precision": 0.8736559139784946,
+    "recall": 0.8145363408521303,
+    "f1": 0.8430609597924773,
+    "macro_precision": 0.8919794721407625,
+    "macro_recall": 0.8778195488721805,
+    "macro_f1": 0.8842538317138604,
+    "confusion_matrix": [
+      [
+        751,
+        47
+      ],
+      [
+        74,
+        325
+      ]
+    ],
+    "classification_report": {
+      "negative": {
+        "precision": 0.9103030303030303,
+        "recall": 0.9411027568922306,
+        "f1-score": 0.9254467036352434,
+        "support": 798.0
+      },
+      "positive": {
+        "precision": 0.8736559139784946,
+        "recall": 0.8145363408521303,
+        "f1-score": 0.8430609597924773,
+        "support": 399.0
+      },
+      "accuracy": 0.8989139515455304,
+      "macro avg": {
+        "precision": 0.8919794721407625,
+        "recall": 0.8778195488721805,
+        "f1-score": 0.8842538317138604,
+        "support": 1197.0
+      },
+      "weighted avg": {
+        "precision": 0.8980873248615184,
+        "recall": 0.8989139515455304,
+        "f1-score": 0.8979847890209881,
+        "support": 1197.0
+      }
+    },
+    "loss": 0.2732632413145494
+  },
+  "epochs_completed": 20,
+  "parameter_count": 798338,
+  "initial_common_parameter_sha256": "8cb2e9c842d4425920817ff6ebb344da5eff117b5d05499ae7d2eafbad55d0d0",
+  "data_fingerprint": "04b7c5e6f575b2df7f6dfbd0c16eba3ff798fa93e278656958c364bf8cd18bb9",
+  "training_seconds": 11.102470099999891,
+  "peak_gpu_allocated_mb": 170.6875,
+  "test_evaluated": false
+}

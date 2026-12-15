@@ -1,0 +1,41 @@
+{
+  "model_class": "ImprovedSentimentTransformer",
+  "source_module": "improved_model.py",
+  "config": {
+    "group": "M",
+    "name": "PE scale 0.1; attention pooling; positive weight 1.0",
+    "optimizer": "AdamW",
+    "dropout": 0.2,
+    "weight_decay": 0.01,
+    "label_smoothing": 0.1,
+    "positional": true,
+    "n_heads": 4,
+    "residual": true,
+    "layernorm": true,
+    "d_model": 128,
+    "d_ff": 256,
+    "n_layers": 2,
+    "max_len": 40,
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "epochs": 20,
+    "seed": 42,
+    "gradient_clip": 1.0,
+    "position_scale": 0.1,
+    "pooling": "attention",
+    "positive_class_weight": 1.0
+  },
+  "epoch": 3,
+  "training_seed": 42,
+  "selection_training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "confirmation_training_seeds": [
+    45,
+    46
+  ],
+  "new_test_evaluated": false,
+  "checkpoint_sha256": "da140d71b91e7728f64410c16af91025638a064ead048add10485e3a29d9845e"
+}

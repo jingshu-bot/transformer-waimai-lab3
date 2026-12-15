@@ -1,0 +1,21 @@
+{
+  "started_utc": "2026-12-06T07:21:06.281217+00:00",
+  "python": "3.12.3",
+  "torch": "2.7.1+cu126",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "data_fingerprint": "04b7c5e6f575b2df7f6dfbd0c16eba3ff798fa93e278656958c364bf8cd18bb9",
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "model": "MeanPoolingBaseline",
+  "test_evaluated": false,
+  "selection": "Highest validation Macro-F1; tie: lower ordinary validation CE",
+  "source_sha256": {
+    "mean_pooling_baseline.py": "1ad813c63a6cadf8f39ddfce7906145785b8a3ab79bf6e56b58eea9d15690db2",
+    "run_experiments.py": "943364c6d98f262a7d3a467aaf704d9beee4bf9dd1065830b7ba67df5df5d820",
+    "run_mean_pooling_study.py": "60d3d11d2fc521285006c74906a656a6873b2288f6f685c607d79427d324aa16"
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "cases": [
+    {
+      "case": "baseline",
+      "name": "原完整模型",
+      "parameters": 798338,
+      "accuracy_mean": 0.9008632692843218,
+      "accuracy_sample_std": 0.002102432312801686,
+      "recall_mean": 0.8137009189640768,
+      "recall_sample_std": 0.011301377826623823,
+      "macro_f1_mean": 0.8862439676271702,
+      "macro_f1_sample_std": 0.00265770448648731,
+      "loss_mean": 0.28982836288583874,
+      "loss_sample_std": 0.010310363188107385,
+      "last_val_loss_mean": 0.8258876901455027,
+      "last_val_loss_sample_std": 0.04922157486649851,
+      "last_val_macro_f1_mean": 0.8528499833451146,
+      "last_val_macro_f1_sample_std": 0.0016558046648241793,
+      "minimum_val_loss_mean": 0.28212944334577766,
+      "minimum_val_loss_sample_std": 0.009640393856886122,
+      "best_epochs": [
+        2,
+        2,
+        3
+      ],
+      "delta_macro_f1_pp": 0.0,
+      "paired_macro_f1_deltas_pp": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "dropout_03",
+      "name": "Dropout=0.3",
+      "parameters": 798338,
+      "accuracy_mean": 0.9016986911723753,
+      "accuracy_sample_std": 0.0033763173636820174,
+      "recall_mean": 0.8070175438596491,
+      "recall_sample_std": 0.039389056755643415,
+      "macro_f1_mean": 0.8866223599465064,
+      "macro_f1_sample_std": 0.004318844031330374,
+      "loss_mean": 0.30068697779333314,
+      "loss_sample_std": 0.002579657611684352,
+      "last_val_loss_mean": 0.7637266213765752,
+      "last_val_loss_sample_std": 0.05448741715607472,
+      "last_val_macro_f1_mean": 0.8546542062120421,
+      "last_val_macro_f1_sample_std": 0.0033157896140128466,
+      "minimum_val_loss_mean": 0.28826419041037926,
+      "minimum_val_loss_sample_std": 0.01276367992299427,
+      "best_epochs": [
+        2,
+        2,
+        2
+      ],
+      "delta_macro_f1_pp": 0.03783923193362293,
+      "paired_macro_f1_deltas_pp": [
+        0.6391150972716697,
+        -0.5261558428614088,
+        0.0005584413905523888
+      ]
+    },
+    {
+      "case": "small_model",
+      "name": "64 维模型",
+      "parameters": 333634,
+      "accuracy_mean": 0.9028125870231133,
+      "accuracy_sample_std": 0.005926983195152532,
+      "recall_mean": 0.8095238095238096,
+      "recall_sample_std": 0.03286936603660151,
+      "macro_f1_mean": 0.8879773605622289,
+      "macro_f1_sample_std": 0.00761249269319523,
+      "loss_mean": 0.2824417832368465,
+      "loss_sample_std": 0.00936836578080581,
+      "last_val_loss_mean": 0.7076813568480663,
+      "last_val_loss_sample_std": 0.08512128486357785,
+      "last_val_macro_f1_mean": 0.8596837952566063,
+      "last_val_macro_f1_sample_std": 0.008335305991883176,
+      "minimum_val_loss_mean": 0.27463290353433495,
+      "minimum_val_loss_sample_std": 0.0022835674130880527,
+      "best_epochs": [
+        2,
+        2,
+        2
+      ],
+      "delta_macro_f1_pp": 0.17333929350586974,
+      "paired_macro_f1_deltas_pp": [
+        0.6081454439337053,
+        0.4103834874045975,
+        -0.4985110508206936
+      ]
+    },
+    {
+      "case": "lower_lr",
+      "name": "学习率=0.0003",
+      "parameters": 798338,
+      "accuracy_mean": 0.9011417432470065,
+      "accuracy_sample_std": 0.0039480498130765,
+      "recall_mean": 0.7911445279866332,
+      "recall_sample_std": 0.008801715750085856,
+      "macro_f1_mean": 0.8851042069868374,
+      "macro_f1_sample_std": 0.003756778432717598,
+      "loss_mean": 0.3031320213375235,
+      "loss_sample_std": 0.022934965266801666,
+      "last_val_loss_mean": 0.7383058272308375,
+      "last_val_loss_sample_std": 0.013581629429170558,
+      "last_val_macro_f1_mean": 0.8581109205847423,
+      "last_val_macro_f1_sample_std": 0.00816983665939141,
+      "minimum_val_loss_mean": 0.28710244884400676,
+      "minimum_val_loss_sample_std": 0.02131101952433304,
+      "best_epochs": [
+        2,
+        4,
+        4
+      ],
+      "delta_macro_f1_pp": -0.1139760640332721,
+      "paired_macro_f1_deltas_pp": [
+        0.40241483045448945,
+        -0.5092619796537523,
+        -0.23508104290056453
+      ]
+    }
+  ],
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "data_split_seed": 42,
+  "runs_verified": 12,
+  "new_training_runs": 11,
+  "epochs_per_run": 20,
+  "highest_mean_validation_macro_f1_case": "small_model",
+  "test_evaluated": false
+}

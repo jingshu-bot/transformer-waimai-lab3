@@ -1,0 +1,61 @@
+{
+  "length_bins_before_truncation": [
+    {
+      "name": "length_le10",
+      "minimum": 0,
+      "maximum": 10
+    },
+    {
+      "name": "length_11_20",
+      "minimum": 11,
+      "maximum": 20
+    },
+    {
+      "name": "length_21_40",
+      "minimum": 21,
+      "maximum": 40
+    },
+    {
+      "name": "length_gt40",
+      "minimum": 41,
+      "maximum": null
+    }
+  ],
+  "negation_tokens": [
+    "不",
+    "没",
+    "没有",
+    "未",
+    "别",
+    "无",
+    "不是",
+    "不能",
+    "不会",
+    "从不",
+    "并非",
+    "不太",
+    "不怎么",
+    "不够",
+    "不好",
+    "不行",
+    "不好吃",
+    "不满意",
+    "不推荐",
+    "没到",
+    "没送"
+  ],
+  "contrast_tokens": [
+    "但是",
+    "但",
+    "不过",
+    "可是",
+    "然而",
+    "却",
+    "虽然",
+    "尽管"
+  ],
+  "cue_matching": "Exact jieba token membership in the first 40 tokens visible to the model",
+  "cue_interpretation": "Lexical cues only; not manually annotated semantic negation/contrast",
+  "frozen_before_subgroup_metrics": true,
+  "test_evaluated": false
+}

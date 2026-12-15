@@ -1,0 +1,61 @@
+{
+  "criterion": "Mean of best-epoch validation Macro-F1 across seeds; tie: mean ordinary CE",
+  "ranking": [
+    "E",
+    "C",
+    "G",
+    "A",
+    "D",
+    "F",
+    "H",
+    "B"
+  ],
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "test_evaluated": false,
+  "checkpoint_candidates": {
+    "E": [
+      "results_final_ls01\\seed_42\\E\\best.pt",
+      "results_final_ls01\\seed_43\\E\\best.pt",
+      "results_final_ls01\\seed_44\\E\\best.pt"
+    ],
+    "C": [
+      "results_final_ls01\\seed_42\\C\\best.pt",
+      "results_final_ls01\\seed_43\\C\\best.pt",
+      "results_final_ls01\\seed_44\\C\\best.pt"
+    ],
+    "G": [
+      "results_final_ls01\\seed_42\\G\\best.pt",
+      "results_final_ls01\\seed_43\\G\\best.pt",
+      "results_final_ls01\\seed_44\\G\\best.pt"
+    ],
+    "A": [
+      "results_final_ls01\\seed_42\\A\\best.pt",
+      "results_final_ls01\\seed_43\\A\\best.pt",
+      "results_final_ls01\\seed_44\\A\\best.pt"
+    ],
+    "D": [
+      "results_final_ls01\\seed_42\\D\\best.pt",
+      "results_final_ls01\\seed_43\\D\\best.pt",
+      "results_final_ls01\\seed_44\\D\\best.pt"
+    ],
+    "F": [
+      "results_final_ls01\\seed_42\\F\\best.pt",
+      "results_final_ls01\\seed_43\\F\\best.pt",
+      "results_final_ls01\\seed_44\\F\\best.pt"
+    ],
+    "H": [
+      "results_final_ls01\\seed_42\\H\\best.pt",
+      "results_final_ls01\\seed_43\\H\\best.pt",
+      "results_final_ls01\\seed_44\\H\\best.pt"
+    ],
+    "B": [
+      "results_final_ls01\\seed_42\\B\\best.pt",
+      "results_final_ls01\\seed_43\\B\\best.pt",
+      "results_final_ls01\\seed_44\\B\\best.pt"
+    ]
+  }
+}

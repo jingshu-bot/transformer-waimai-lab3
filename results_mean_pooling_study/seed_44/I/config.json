@@ -1,0 +1,15 @@
+{
+  "group": "I",
+  "name": "Embedding mean pooling classifier",
+  "optimizer": "AdamW",
+  "dropout": 0.2,
+  "weight_decay": 0.01,
+  "label_smoothing": 0.1,
+  "d_model": 128,
+  "max_len": 40,
+  "learning_rate": 0.001,
+  "batch_size": 128,
+  "epochs": 20,
+  "seed": 44,
+  "gradient_clip": 1.0
+}

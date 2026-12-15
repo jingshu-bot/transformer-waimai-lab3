@@ -1,0 +1,38 @@
+[
+  {
+    "source_row_id":2756,
+    "label":1,
+    "prediction":0,
+    "positive_probability":0.037505818,
+    "predicted_class_probability":0.962494182,
+    "correct":false,
+    "token_length_before_truncation":23,
+    "was_truncated":false,
+    "review":"商家因为某个东西售完直接取消了订单，就不能提前打个电话么，白等了半小时。",
+    "visible_tokens":"商家 因为 某个 东西 售完 直接 取消 了 订单 ， 就 不能 提前 打 个 电话 么 ， 白 等 了 半小时 。"
+  },
+  {
+    "source_row_id":2779,
+    "label":1,
+    "prediction":0,
+    "positive_probability":0.0411654552,
+    "predicted_class_probability":0.9588345448,
+    "correct":false,
+    "token_length_before_truncation":7,
+    "was_truncated":false,
+    "review":"为何没有发票,为何不开发票",
+    "visible_tokens":"为何 没有 发票 , 为何 不 开发票"
+  },
+  {
+    "source_row_id":3680,
+    "label":1,
+    "prediction":0,
+    "positive_probability":0.0412022805,
+    "predicted_class_probability":0.9587977195,
+    "correct":false,
+    "token_length_before_truncation":13,
+    "was_truncated":false,
+    "review":"菜太难吃了！一次够了！再也不买了",
+    "visible_tokens":"菜 太 难吃 了 ！ 一次 够 了 ！ 再也 不 买 了"
+  }
+]

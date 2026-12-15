@@ -1,0 +1,38 @@
+[
+  {
+    "source_row_id":11969,
+    "label":0,
+    "prediction":1,
+    "positive_probability":0.9818064388,
+    "predicted_class_probability":0.9818064388,
+    "correct":false,
+    "token_length_before_truncation":7,
+    "was_truncated":false,
+    "review":"谢谢！速度很快辛苦了！",
+    "visible_tokens":"谢谢 ！ 速度 很快 辛苦 了 ！"
+  },
+  {
+    "source_row_id":6960,
+    "label":0,
+    "prediction":1,
+    "positive_probability":0.9797729069,
+    "predicted_class_probability":0.9797729069,
+    "correct":false,
+    "token_length_before_truncation":6,
+    "was_truncated":false,
+    "review":"挺好吃，送餐快。",
+    "visible_tokens":"挺好吃 ， 送 餐 快 。"
+  },
+  {
+    "source_row_id":10683,
+    "label":0,
+    "prediction":1,
+    "positive_probability":0.9752162472,
+    "predicted_class_probability":0.9752162472,
+    "correct":false,
+    "token_length_before_truncation":6,
+    "was_truncated":false,
+    "review":"百度骑士太给力了",
+    "visible_tokens":"百度 骑士 太 给 力 了"
+  }
+]

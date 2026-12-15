@@ -1,0 +1,3 @@
+﻿was_truncated,count,correct,accuracy,errors
+False,1096,964,0.8795620437956204,132
+True,102,99,0.9705882352941176,3

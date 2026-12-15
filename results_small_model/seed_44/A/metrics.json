@@ -1,0 +1,77 @@
+{
+  "config": {
+    "group": "A",
+    "name": "Full model",
+    "optimizer": "AdamW",
+    "dropout": 0.2,
+    "weight_decay": 0.01,
+    "positional": true,
+    "n_heads": 4,
+    "residual": true,
+    "layernorm": true,
+    "d_model": 64,
+    "d_ff": 128,
+    "n_layers": 2,
+    "max_len": 40,
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "epochs": 20,
+    "seed": 44,
+    "gradient_clip": 1.0
+  },
+  "best_epoch": 2,
+  "validation": {
+    "accuracy": 0.8964076858813701,
+    "precision": 0.8962536023054755,
+    "recall": 0.7794486215538847,
+    "f1": 0.8337801608579088,
+    "macro_precision": 0.8963620952703848,
+    "macro_recall": 0.8671679197994988,
+    "macro_f1": 0.8792687212056535,
+    "confusion_matrix": [
+      [
+        762,
+        36
+      ],
+      [
+        88,
+        311
+      ]
+    ],
+    "classification_report": {
+      "negative": {
+        "precision": 0.8964705882352941,
+        "recall": 0.9548872180451128,
+        "f1-score": 0.9247572815533981,
+        "support": 798.0
+      },
+      "positive": {
+        "precision": 0.8962536023054755,
+        "recall": 0.7794486215538847,
+        "f1-score": 0.8337801608579088,
+        "support": 399.0
+      },
+      "accuracy": 0.8964076858813701,
+      "macro avg": {
+        "precision": 0.8963620952703848,
+        "recall": 0.8671679197994988,
+        "f1-score": 0.8792687212056535,
+        "support": 1197.0
+      },
+      "weighted avg": {
+        "precision": 0.8963982595920212,
+        "recall": 0.8964076858813701,
+        "f1-score": 0.8944315746549016,
+        "support": 1197.0
+      }
+    },
+    "loss": 0.27214994884672616
+  },
+  "epochs_completed": 20,
+  "parameter_count": 333634,
+  "initial_common_parameter_sha256": "c1a01e0e68d33739b92f1a0847ac333dada541a165b6b8de86e650c8e4a5efd1",
+  "data_fingerprint": "04b7c5e6f575b2df7f6dfbd0c16eba3ff798fa93e278656958c364bf8cd18bb9",
+  "training_seconds": 9.584147700000358,
+  "peak_gpu_allocated_mb": 124.81201171875,
+  "test_evaluated": false
+}

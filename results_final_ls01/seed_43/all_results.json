@@ -1,0 +1,666 @@
+[
+  {
+    "config": {
+      "group": "A",
+      "name": "Full model",
+      "optimizer": "AdamW",
+      "dropout": 0.2,
+      "weight_decay": 0.01,
+      "label_smoothing": 0.1,
+      "positional": true,
+      "n_heads": 4,
+      "residual": true,
+      "layernorm": true,
+      "d_model": 128,
+      "d_ff": 256,
+      "n_layers": 2,
+      "max_len": 40,
+      "learning_rate": 0.001,
+      "batch_size": 128,
+      "epochs": 20,
+      "seed": 43,
+      "gradient_clip": 1.0
+    },
+    "best_epoch": 2,
+    "validation": {
+      "accuracy": 0.9039264828738512,
+      "precision": 0.9034090909090909,
+      "recall": 0.7969924812030075,
+      "f1": 0.8468708388814914,
+      "macro_precision": 0.9037755513717052,
+      "macro_recall": 0.8771929824561403,
+      "macro_f1": 0.8884384626543793,
+      "confusion_matrix": [
+        [
+          764,
+          34
+        ],
+        [
+          81,
+          318
+        ]
+      ],
+      "classification_report": {
+        "negative": {
+          "precision": 0.9041420118343195,
+          "recall": 0.9573934837092731,
+          "f1-score": 0.9300060864272672,
+          "support": 798.0
+        },
+        "positive": {
+          "precision": 0.9034090909090909,
+          "recall": 0.7969924812030075,
+          "f1-score": 0.8468708388814914,
+          "support": 399.0
+        },
+        "accuracy": 0.9039264828738512,
+        "macro avg": {
+          "precision": 0.9037755513717052,
+          "recall": 0.8771929824561403,
+          "f1-score": 0.8884384626543793,
+          "support": 1197.0
+        },
+        "weighted avg": {
+          "precision": 0.9038977048592434,
+          "recall": 0.9039264828738512,
+          "f1-score": 0.9022943372453419,
+          "support": 1197.0
+        }
+      },
+      "loss": 0.27566948988682644
+    },
+    "epochs_completed": 20,
+    "parameter_count": 798338,
+    "initial_common_parameter_sha256": "e065356366b757ab8b0a05f824c8c9cd71907a055bc1424338dadbc877882c03",
+    "data_fingerprint": "04b7c5e6f575b2df7f6dfbd0c16eba3ff798fa93e278656958c364bf8cd18bb9",
+    "training_seconds": 9.624913099999958,
+    "peak_gpu_allocated_mb": 171.31298828125,
+    "test_evaluated": false,
+    "loss_definitions": {
+      "train_loss": "Cross-entropy with configured label_smoothing; train mode",
+      "train_unsmoothed_loss": "Ordinary cross-entropy on the same train-mode logits",
+      "validation_loss": "Ordinary cross-entropy, label_smoothing=0; eval mode"
+    }
+  },
+  {
+    "config": {
+      "group": "B",
+      "name": "Adam optimizer",
+      "optimizer": "Adam",
+      "dropout": 0.2,
+      "weight_decay": 0.01,
+      "label_smoothing": 0.1,
+      "positional": true,
+      "n_heads": 4,
+      "residual": true,
+      "layernorm": true,
+      "d_model": 128,
+      "d_ff": 256,
+      "n_layers": 2,
+      "max_len": 40,
+      "learning_rate": 0.001,
+      "batch_size": 128,
+      "epochs": 20,
+      "seed": 43,
+      "gradient_clip": 1.0
+    },
+    "best_epoch": 14,
+    "validation": {
+      "accuracy": 0.8972431077694235,
+      "precision": 0.8689839572192514,
+      "recall": 0.8145363408521303,
+      "f1": 0.8408796895213454,
+      "macro_precision": 0.8895345059486293,
+      "macro_recall": 0.8765664160401003,
+      "macro_f1": 0.8825003012690009,
+      "confusion_matrix": [
+        [
+          749,
+          49
+        ],
+        [
+          74,
+          325
+        ]
+      ],
+      "classification_report": {
+        "negative": {
+          "precision": 0.9100850546780073,
+          "recall": 0.9385964912280702,
+          "f1-score": 0.9241209130166563,
+          "support": 798.0
+        },
+        "positive": {
+          "precision": 0.8689839572192514,
+          "recall": 0.8145363408521303,
+          "f1-score": 0.8408796895213454,
+          "support": 399.0
+        },
+        "accuracy": 0.8972431077694235,
+        "macro avg": {
+          "precision": 0.8895345059486293,
+          "recall": 0.8765664160401003,
+          "f1-score": 0.8825003012690009,
+          "support": 1197.0
+        },
+        "weighted avg": {
+          "precision": 0.8963846888584219,
+          "recall": 0.8972431077694235,
+          "f1-score": 0.8963738385182194,
+          "support": 1197.0
+        }
+      },
+      "loss": 0.2765279338075005
+    },
+    "epochs_completed": 20,
+    "parameter_count": 798338,
+    "initial_common_parameter_sha256": "e065356366b757ab8b0a05f824c8c9cd71907a055bc1424338dadbc877882c03",
+    "data_fingerprint": "04b7c5e6f575b2df7f6dfbd0c16eba3ff798fa93e278656958c364bf8cd18bb9",
+    "training_seconds": 9.995753799999875,
+    "peak_gpu_allocated_mb": 171.31298828125,
+    "test_evaluated": false,
+    "loss_definitions": {
+      "train_loss": "Cross-entropy with configured label_smoothing; train mode",
+      "train_unsmoothed_loss": "Ordinary cross-entropy on the same train-mode logits",
+      "validation_loss": "Ordinary cross-entropy, label_smoothing=0; eval mode"
+    }
+  },
+  {
+    "config": {
+      "group": "C",
+      "name": "No dropout",
+      "optimizer": "AdamW",
+      "dropout": 0.0,
+      "weight_decay": 0.01,
+      "label_smoothing": 0.1,
+      "positional": true,
+      "n_heads": 4,
+      "residual": true,
+      "layernorm": true,
+      "d_model": 128,
+      "d_ff": 256,
+      "n_layers": 2,
+      "max_len": 40,
+      "learning_rate": 0.001,
+      "batch_size": 128,
+      "epochs": 20,
+      "seed": 43,
+      "gradient_clip": 1.0
+    },
+    "best_epoch": 2,
+    "validation": {
+      "accuracy": 0.9047619047619048,
+      "precision": 0.8991596638655462,
+      "recall": 0.8045112781954887,
+      "f1": 0.8492063492063492,
+      "macro_precision": 0.9031512605042017,
+      "macro_recall": 0.8796992481203008,
+      "macro_f1": 0.8898046398046398,
+      "confusion_matrix": [
+        [
+          762,
+          36
+        ],
+        [
+          78,
+          321
+        ]
+      ],
+      "classification_report": {
+        "negative": {
+          "precision": 0.9071428571428571,
+          "recall": 0.9548872180451128,
+          "f1-score": 0.9304029304029304,
+          "support": 798.0
+        },
+        "positive": {
+          "precision": 0.8991596638655462,
+          "recall": 0.8045112781954887,
+          "f1-score": 0.8492063492063492,
+          "support": 399.0
+        },
+        "accuracy": 0.9047619047619048,
+        "macro avg": {
+          "precision": 0.9031512605042017,
+          "recall": 0.8796992481203008,
+          "f1-score": 0.8898046398046398,
+          "support": 1197.0
+        },
+        "weighted avg": {
+          "precision": 0.9044817927170867,
+          "recall": 0.9047619047619048,
+          "f1-score": 0.9033374033374033,
+          "support": 1197.0
+        }
+      },
+      "loss": 0.2598490958026577
+    },
+    "epochs_completed": 20,
+    "parameter_count": 798338,
+    "initial_common_parameter_sha256": "e065356366b757ab8b0a05f824c8c9cd71907a055bc1424338dadbc877882c03",
+    "data_fingerprint": "04b7c5e6f575b2df7f6dfbd0c16eba3ff798fa93e278656958c364bf8cd18bb9",
+    "training_seconds": 8.491992499999924,
+    "peak_gpu_allocated_mb": 147.02587890625,
+    "test_evaluated": false,
+    "loss_definitions": {
+      "train_loss": "Cross-entropy with configured label_smoothing; train mode",
+      "train_unsmoothed_loss": "Ordinary cross-entropy on the same train-mode logits",
+      "validation_loss": "Ordinary cross-entropy, label_smoothing=0; eval mode"
+    }
+  },
+  {
+    "config": {
+      "group": "D",
+      "name": "No weight decay",
+      "optimizer": "AdamW",
+      "dropout": 0.2,
+      "weight_decay": 0.0,
+      "label_smoothing": 0.1,
+      "positional": true,
+      "n_heads": 4,
+      "residual": true,
+      "layernorm": true,
+      "d_model": 128,
+      "d_ff": 256,
+      "n_layers": 2,
+      "max_len": 40,
+      "learning_rate": 0.001,
+      "batch_size": 128,
+      "epochs": 20,
+      "seed": 43,
+      "gradient_clip": 1.0
+    },
+    "best_epoch": 2,
+    "validation": {
+      "accuracy": 0.9030910609857978,
+      "precision": 0.9008498583569405,
+      "recall": 0.7969924812030075,
+      "f1": 0.8457446808510638,
+      "macro_precision": 0.9024391471879489,
+      "macro_recall": 0.8765664160401002,
+      "macro_f1": 0.8875495633244357,
+      "confusion_matrix": [
+        [
+          763,
+          35
+        ],
+        [
+          81,
+          318
+        ]
+      ],
+      "classification_report": {
+        "negative": {
+          "precision": 0.9040284360189573,
+          "recall": 0.956140350877193,
+          "f1-score": 0.9293544457978076,
+          "support": 798.0
+        },
+        "positive": {
+          "precision": 0.9008498583569405,
+          "recall": 0.7969924812030075,
+          "f1-score": 0.8457446808510638,
+          "support": 399.0
+        },
+        "accuracy": 0.9030910609857978,
+        "macro avg": {
+          "precision": 0.9024391471879489,
+          "recall": 0.8765664160401002,
+          "f1-score": 0.8875495633244357,
+          "support": 1197.0
+        },
+        "weighted avg": {
+          "precision": 0.9029689101316185,
+          "recall": 0.9030910609857978,
+          "f1-score": 0.9014845241488929,
+          "support": 1197.0
+        }
+      },
+      "loss": 0.27487682320221124
+    },
+    "epochs_completed": 20,
+    "parameter_count": 798338,
+    "initial_common_parameter_sha256": "e065356366b757ab8b0a05f824c8c9cd71907a055bc1424338dadbc877882c03",
+    "data_fingerprint": "04b7c5e6f575b2df7f6dfbd0c16eba3ff798fa93e278656958c364bf8cd18bb9",
+    "training_seconds": 9.238458899999841,
+    "peak_gpu_allocated_mb": 171.31298828125,
+    "test_evaluated": false,
+    "loss_definitions": {
+      "train_loss": "Cross-entropy with configured label_smoothing; train mode",
+      "train_unsmoothed_loss": "Ordinary cross-entropy on the same train-mode logits",
+      "validation_loss": "Ordinary cross-entropy, label_smoothing=0; eval mode"
+    }
+  },
+  {
+    "config": {
+      "group": "E",
+      "name": "No positional encoding",
+      "optimizer": "AdamW",
+      "dropout": 0.2,
+      "weight_decay": 0.01,
+      "label_smoothing": 0.1,
+      "positional": false,
+      "n_heads": 4,
+      "residual": true,
+      "layernorm": true,
+      "d_model": 128,
+      "d_ff": 256,
+      "n_layers": 2,
+      "max_len": 40,
+      "learning_rate": 0.001,
+      "batch_size": 128,
+      "epochs": 20,
+      "seed": 43,
+      "gradient_clip": 1.0
+    },
+    "best_epoch": 2,
+    "validation": {
+      "accuracy": 0.9030910609857978,
+      "precision": 0.8793565683646113,
+      "recall": 0.8220551378446115,
+      "f1": 0.8497409326424871,
+      "macro_precision": 0.896595759910461,
+      "macro_recall": 0.8828320802005012,
+      "macro_f1": 0.8891121432632905,
+      "confusion_matrix": [
+        [
+          753,
+          45
+        ],
+        [
+          71,
+          328
+        ]
+      ],
+      "classification_report": {
+        "negative": {
+          "precision": 0.9138349514563107,
+          "recall": 0.943609022556391,
+          "f1-score": 0.9284833538840938,
+          "support": 798.0
+        },
+        "positive": {
+          "precision": 0.8793565683646113,
+          "recall": 0.8220551378446115,
+          "f1-score": 0.8497409326424871,
+          "support": 399.0
+        },
+        "accuracy": 0.9030910609857978,
+        "macro avg": {
+          "precision": 0.896595759910461,
+          "recall": 0.8828320802005012,
+          "f1-score": 0.8891121432632905,
+          "support": 1197.0
+        },
+        "weighted avg": {
+          "precision": 0.9023421570924108,
+          "recall": 0.9030910609857978,
+          "f1-score": 0.9022358801368915,
+          "support": 1197.0
+        }
+      },
+      "loss": 0.27597206517269735
+    },
+    "epochs_completed": 20,
+    "parameter_count": 798338,
+    "initial_common_parameter_sha256": "e065356366b757ab8b0a05f824c8c9cd71907a055bc1424338dadbc877882c03",
+    "data_fingerprint": "04b7c5e6f575b2df7f6dfbd0c16eba3ff798fa93e278656958c364bf8cd18bb9",
+    "training_seconds": 9.243441299999631,
+    "peak_gpu_allocated_mb": 171.29345703125,
+    "test_evaluated": false,
+    "loss_definitions": {
+      "train_loss": "Cross-entropy with configured label_smoothing; train mode",
+      "train_unsmoothed_loss": "Ordinary cross-entropy on the same train-mode logits",
+      "validation_loss": "Ordinary cross-entropy, label_smoothing=0; eval mode"
+    }
+  },
+  {
+    "config": {
+      "group": "F",
+      "name": "Single attention head",
+      "optimizer": "AdamW",
+      "dropout": 0.2,
+      "weight_decay": 0.01,
+      "label_smoothing": 0.1,
+      "positional": true,
+      "n_heads": 1,
+      "residual": true,
+      "layernorm": true,
+      "d_model": 128,
+      "d_ff": 256,
+      "n_layers": 2,
+      "max_len": 40,
+      "learning_rate": 0.001,
+      "batch_size": 128,
+      "epochs": 20,
+      "seed": 43,
+      "gradient_clip": 1.0
+    },
+    "best_epoch": 2,
+    "validation": {
+      "accuracy": 0.9047619047619048,
+      "precision": 0.9130434782608695,
+      "recall": 0.7894736842105263,
+      "f1": 0.8467741935483871,
+      "macro_precision": 0.9072259644825474,
+      "macro_recall": 0.8759398496240601,
+      "macro_f1": 0.8888416422287391,
+      "confusion_matrix": [
+        [
+          768,
+          30
+        ],
+        [
+          84,
+          315
+        ]
+      ],
+      "classification_report": {
+        "negative": {
+          "precision": 0.9014084507042254,
+          "recall": 0.9624060150375939,
+          "f1-score": 0.9309090909090909,
+          "support": 798.0
+        },
+        "positive": {
+          "precision": 0.9130434782608695,
+          "recall": 0.7894736842105263,
+          "f1-score": 0.8467741935483871,
+          "support": 399.0
+        },
+        "accuracy": 0.9047619047619048,
+        "macro avg": {
+          "precision": 0.9072259644825474,
+          "recall": 0.8759398496240601,
+          "f1-score": 0.8888416422287391,
+          "support": 1197.0
+        },
+        "weighted avg": {
+          "precision": 0.9052867932231067,
+          "recall": 0.9047619047619048,
+          "f1-score": 0.9028641251221896,
+          "support": 1197.0
+        }
+      },
+      "loss": 0.2684638486271016
+    },
+    "epochs_completed": 20,
+    "parameter_count": 798338,
+    "initial_common_parameter_sha256": "e065356366b757ab8b0a05f824c8c9cd71907a055bc1424338dadbc877882c03",
+    "data_fingerprint": "04b7c5e6f575b2df7f6dfbd0c16eba3ff798fa93e278656958c364bf8cd18bb9",
+    "training_seconds": 8.989631600000394,
+    "peak_gpu_allocated_mb": 160.14111328125,
+    "test_evaluated": false,
+    "loss_definitions": {
+      "train_loss": "Cross-entropy with configured label_smoothing; train mode",
+      "train_unsmoothed_loss": "Ordinary cross-entropy on the same train-mode logits",
+      "validation_loss": "Ordinary cross-entropy, label_smoothing=0; eval mode"
+    }
+  },
+  {
+    "config": {
+      "group": "G",
+      "name": "No residual connections",
+      "optimizer": "AdamW",
+      "dropout": 0.2,
+      "weight_decay": 0.01,
+      "label_smoothing": 0.1,
+      "positional": true,
+      "n_heads": 4,
+      "residual": false,
+      "layernorm": true,
+      "d_model": 128,
+      "d_ff": 256,
+      "n_layers": 2,
+      "max_len": 40,
+      "learning_rate": 0.001,
+      "batch_size": 128,
+      "epochs": 20,
+      "seed": 43,
+      "gradient_clip": 1.0
+    },
+    "best_epoch": 2,
+    "validation": {
+      "accuracy": 0.9047619047619048,
+      "precision": 0.888283378746594,
+      "recall": 0.8170426065162907,
+      "f1": 0.8511749347258486,
+      "macro_precision": 0.9001657857588392,
+      "macro_recall": 0.8828320802005012,
+      "macro_f1": 0.8905751823506393,
+      "confusion_matrix": [
+        [
+          757,
+          41
+        ],
+        [
+          73,
+          326
+        ]
+      ],
+      "classification_report": {
+        "negative": {
+          "precision": 0.9120481927710843,
+          "recall": 0.9486215538847118,
+          "f1-score": 0.9299754299754299,
+          "support": 798.0
+        },
+        "positive": {
+          "precision": 0.888283378746594,
+          "recall": 0.8170426065162907,
+          "f1-score": 0.8511749347258486,
+          "support": 399.0
+        },
+        "accuracy": 0.9047619047619048,
+        "macro avg": {
+          "precision": 0.9001657857588392,
+          "recall": 0.8828320802005012,
+          "f1-score": 0.8905751823506393,
+          "support": 1197.0
+        },
+        "weighted avg": {
+          "precision": 0.9041265880962542,
+          "recall": 0.9047619047619048,
+          "f1-score": 0.9037085982255695,
+          "support": 1197.0
+        }
+      },
+      "loss": 0.27453177315848215
+    },
+    "epochs_completed": 20,
+    "parameter_count": 798338,
+    "initial_common_parameter_sha256": "e065356366b757ab8b0a05f824c8c9cd71907a055bc1424338dadbc877882c03",
+    "data_fingerprint": "04b7c5e6f575b2df7f6dfbd0c16eba3ff798fa93e278656958c364bf8cd18bb9",
+    "training_seconds": 9.162615000000187,
+    "peak_gpu_allocated_mb": 170.68798828125,
+    "test_evaluated": false,
+    "loss_definitions": {
+      "train_loss": "Cross-entropy with configured label_smoothing; train mode",
+      "train_unsmoothed_loss": "Ordinary cross-entropy on the same train-mode logits",
+      "validation_loss": "Ordinary cross-entropy, label_smoothing=0; eval mode"
+    }
+  },
+  {
+    "config": {
+      "group": "H",
+      "name": "No layer normalization",
+      "optimizer": "AdamW",
+      "dropout": 0.2,
+      "weight_decay": 0.01,
+      "label_smoothing": 0.1,
+      "positional": true,
+      "n_heads": 4,
+      "residual": true,
+      "layernorm": false,
+      "d_model": 128,
+      "d_ff": 256,
+      "n_layers": 2,
+      "max_len": 40,
+      "learning_rate": 0.001,
+      "batch_size": 128,
+      "epochs": 20,
+      "seed": 43,
+      "gradient_clip": 1.0
+    },
+    "best_epoch": 2,
+    "validation": {
+      "accuracy": 0.9014202172096909,
+      "precision": 0.8726790450928382,
+      "recall": 0.8245614035087719,
+      "f1": 0.8479381443298969,
+      "macro_precision": 0.8936565957171508,
+      "macro_recall": 0.8822055137844611,
+      "macro_f1": 0.887504300842328,
+      "confusion_matrix": [
+        [
+          750,
+          48
+        ],
+        [
+          70,
+          329
+        ]
+      ],
+      "classification_report": {
+        "negative": {
+          "precision": 0.9146341463414634,
+          "recall": 0.9398496240601504,
+          "f1-score": 0.927070457354759,
+          "support": 798.0
+        },
+        "positive": {
+          "precision": 0.8726790450928382,
+          "recall": 0.8245614035087719,
+          "f1-score": 0.8479381443298969,
+          "support": 399.0
+        },
+        "accuracy": 0.9014202172096909,
+        "macro avg": {
+          "precision": 0.8936565957171508,
+          "recall": 0.8822055137844611,
+          "f1-score": 0.887504300842328,
+          "support": 1197.0
+        },
+        "weighted avg": {
+          "precision": 0.9006491125919216,
+          "recall": 0.9014202172096909,
+          "f1-score": 0.900693019679805,
+          "support": 1197.0
+        }
+      },
+      "loss": 0.25436590030577744
+    },
+    "epochs_completed": 20,
+    "parameter_count": 797314,
+    "initial_common_parameter_sha256": "e065356366b757ab8b0a05f824c8c9cd71907a055bc1424338dadbc877882c03",
+    "data_fingerprint": "04b7c5e6f575b2df7f6dfbd0c16eba3ff798fa93e278656958c364bf8cd18bb9",
+    "training_seconds": 8.395759500000167,
+    "peak_gpu_allocated_mb": 163.68310546875,
+    "test_evaluated": false,
+    "loss_definitions": {
+      "train_loss": "Cross-entropy with configured label_smoothing; train mode",
+      "train_unsmoothed_loss": "Ordinary cross-entropy on the same train-mode logits",
+      "validation_loss": "Ordinary cross-entropy, label_smoothing=0; eval mode"
+    }
+  }
+]

@@ -1,0 +1,95 @@
+{
+  "config": {
+    "group": "R",
+    "name": "PE scale 0.1; attention and lexical fusion",
+    "optimizer": "AdamW",
+    "dropout": 0.2,
+    "weight_decay": 0.01,
+    "label_smoothing": 0.1,
+    "positional": true,
+    "n_heads": 4,
+    "residual": true,
+    "layernorm": true,
+    "d_model": 128,
+    "d_ff": 256,
+    "n_layers": 2,
+    "max_len": 40,
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "epochs": 20,
+    "seed": 43,
+    "gradient_clip": 1.0,
+    "position_scale": 0.1,
+    "pooling": "attention",
+    "positive_class_weight": 1.0,
+    "lexical_fusion": true
+  },
+  "best_epoch": 1,
+  "validation": {
+    "accuracy": 0.9005847953216374,
+    "precision": 0.8888888888888888,
+    "recall": 0.8020050125313283,
+    "f1": 0.8432147562582345,
+    "macro_precision": 0.8972520908004779,
+    "macro_recall": 0.8759398496240601,
+    "macro_f1": 0.8852159408202487,
+    "confusion_matrix": [
+      [
+        758,
+        40
+      ],
+      [
+        79,
+        320
+      ]
+    ],
+    "classification_report": {
+      "negative": {
+        "precision": 0.9056152927120669,
+        "recall": 0.949874686716792,
+        "f1-score": 0.927217125382263,
+        "support": 798.0
+      },
+      "positive": {
+        "precision": 0.8888888888888888,
+        "recall": 0.8020050125313283,
+        "f1-score": 0.8432147562582345,
+        "support": 399.0
+      },
+      "accuracy": 0.9005847953216374,
+      "macro avg": {
+        "precision": 0.8972520908004779,
+        "recall": 0.8759398496240601,
+        "f1-score": 0.8852159408202487,
+        "support": 1197.0
+      },
+      "weighted avg": {
+        "precision": 0.9000398247710075,
+        "recall": 0.9005847953216374,
+        "f1-score": 0.8992163356742535,
+        "support": 1197.0
+      }
+    },
+    "loss": 0.27143996261813386
+  },
+  "epochs_completed": 20,
+  "parameter_count": 798725,
+  "initial_common_parameter_sha256": "38769b52e7dd828999b2affad16e4828349461519e5423cede3282a05d076e44",
+  "data_fingerprint": "04b7c5e6f575b2df7f6dfbd0c16eba3ff798fa93e278656958c364bf8cd18bb9",
+  "training_seconds": 12.443217199999708,
+  "peak_gpu_allocated_mb": 173.82275390625,
+  "test_evaluated": false,
+  "model_class": "ImprovedSentimentTransformer",
+  "initialization_info": {
+    "reference_common_parameter_sha256": "e065356366b757ab8b0a05f824c8c9cd71907a055bc1424338dadbc877882c03",
+    "shared_parameters": "All original Transformer parameters use the same random initialization",
+    "attention_pooling_initialization": "Uniform over non-PAD tokens",
+    "lexical_fusion": true
+  },
+  "training_class_weights": null,
+  "loss_definitions": {
+    "train_loss": "Cross-entropy with configured label_smoothing and class weights; train mode",
+    "train_unsmoothed_loss": "Ordinary cross-entropy on the same train-mode logits",
+    "validation_loss": "Ordinary cross-entropy, label_smoothing=0; eval mode"
+  }
+}

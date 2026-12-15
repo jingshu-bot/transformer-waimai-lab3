@@ -1,0 +1,52 @@
+{
+  "source_sha256": "b8b5c11c00b51578d35937fca56e03a126b45381f1ea4b22893237cb377a26fe",
+  "source_rows": 11987,
+  "invalid_or_empty_removed": 0,
+  "conflicting_texts": 7,
+  "conflicting_rows_removed": 14,
+  "same_label_duplicate_rows_removed": 0,
+  "clean_rows": 11973,
+  "seed": 42,
+  "max_len": 40,
+  "min_freq": 2,
+  "max_vocab": 20000,
+  "vocab_size": 4165,
+  "tokenizer": "jieba.lcut(HMM=False)",
+  "splits": {
+    "train": {
+      "count": 9578,
+      "labels": {
+        "0": 6384,
+        "1": 3194
+      }
+    },
+    "val": {
+      "count": 1197,
+      "labels": {
+        "0": 798,
+        "1": 399
+      }
+    },
+    "test": {
+      "count": 1198,
+      "labels": {
+        "0": 798,
+        "1": 400
+      }
+    }
+  },
+  "encoding": {
+    "train": {
+      "truncated_fraction": 0.07830444769262894,
+      "unknown_fraction_after_truncation": 0.017331655375225775,
+      "mean_token_length": 17.711108790979328
+    },
+    "val": {
+      "truncated_fraction": 0.09022556390977443,
+      "unknown_fraction_after_truncation": 0.031002570694087402,
+      "mean_token_length": 18.931495405179614
+    }
+  },
+  "conflict_policy": "Remove all rows whose stripped review has conflicting labels",
+  "split_policy": "stratified 80/10/10; ceil for holdout, then split holdout in half"
+}

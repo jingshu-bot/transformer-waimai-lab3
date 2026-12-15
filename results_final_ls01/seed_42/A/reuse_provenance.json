@@ -1,0 +1,40 @@
+{
+  "source_directory": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_regularization_followup\\ls_01\\seed_42",
+  "file_sha256": {
+    "best.pt": "a0301d0a7663b12ef040bf5d6f80b1c7014e00e3229c3ec8636159603115aa47",
+    "config.json": "eae5b3878bec5a3fd07b1e28e3ad96abb5cc2cd1667b37535ade1940ae320e2c",
+    "history.json": "94b72043756d565ec4cd5eabd1bde7f3944eea61c982fdc07e2ca8e53a074815",
+    "history.jsonl": "d60f13844528f2ed8dcd6ddf7e15cd0185bf410579aaa708f17dec7093b6713d",
+    "metrics.json": "2ef8f19d0fa5b72c05f02aa48f9e5f59339495cc6ea3ff83268f0216d2809789",
+    "val_predictions.npz": "37ae8c9bb5343d0a950c22c9d62a98b6cc7429394c539e070b88f758aba4e586"
+  },
+  "source_environment": {
+    "started_utc": "2026-12-06T06:58:17.044769+00:00",
+    "python": "3.12.3",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "torch": "2.7.1+cu126",
+      "numpy": "1.26.4",
+      "pandas": "2.2.2",
+      "scikit-learn": "1.5.1",
+      "jieba": "0.42.1",
+      "matplotlib": "3.9.2"
+    },
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+    "cuda_runtime": "12.6",
+    "deterministic_algorithms": true,
+    "precision": "float32; TF32 disabled; no AMP",
+    "torch_num_threads": 4,
+    "data_fingerprint": "04b7c5e6f575b2df7f6dfbd0c16eba3ff798fa93e278656958c364bf8cd18bb9",
+    "selection_rule": "Highest validation Macro-F1; tie: lower validation CE loss",
+    "test_policy": "No test data is loaded by this program",
+    "validation_loss": "Ordinary cross-entropy; label_smoothing=0",
+    "source_sha256": {
+      "model.py": "4ac4267806fafb3efdec7262b25f4587f8759d265dd75cfa3452b29016ef6ffe",
+      "prepare_data.py": "7678fcbc430c28f957ec30bb66f3a95ad995a9e514fb6066bce7b7937978e43c",
+      "run_experiments.py": "f4a1ec1079be2c7be3261ec1d4022645d81613616205b1b2f95a0a6eebc6fb5e"
+    }
+  },
+  "mode": "Reused completed run; weights and results copied without retraining"
+}

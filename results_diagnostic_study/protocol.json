@@ -1,0 +1,56 @@
+{
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "data_fingerprint": "04b7c5e6f575b2df7f6dfbd0c16eba3ff798fa93e278656958c364bf8cd18bb9",
+  "shuffle": {
+    "groups": [
+      "A",
+      "E",
+      "I"
+    ],
+    "shuffle_seeds": [
+      1201,
+      1202,
+      1203,
+      1204,
+      1205
+    ],
+    "method": "Permute only the non-PAD IDs after original max_len=40 truncation; use identical permutation plans for every checkpoint",
+    "metrics": [
+      "ordinary_CE",
+      "accuracy",
+      "macro_f1",
+      "prediction_agreement",
+      "absolute_positive_probability_change"
+    ],
+    "retrain": false,
+    "no_position_checks": "E and I should preserve predictions and probabilities up to floating-point tolerance"
+  },
+  "depth": {
+    "depths": [
+      2,
+      4
+    ],
+    "groups": [
+      "A",
+      "G",
+      "H"
+    ],
+    "new_training_runs": 9,
+    "epochs": 20,
+    "label_smoothing": 0.1,
+    "reuse_depth2": "results_final_ls01",
+    "model_settings": "Original full-model recipe; not the later M improvement candidate",
+    "gradient_tracking": "Actual pre-clipping norms per update in newly trained four-layer models",
+    "fixed_checkpoint_probe": "For both depths, compute eval-mode training-objective gradients on the same first 512 training rows at the saved best checkpoint. These are not reconstructed epochwise training gradients."
+  },
+  "test_policy": "No test sample reads, no test inference, no changes to old test artifacts",
+  "old_test_artifact_hashes": {
+    "results_final_test\\model_lock.json": "cb4a334803f1310a4e351ca9bc7bdaa21a609d3986091eca140d73d42053e066",
+    "results_final_test\\metrics.json": "629c052658533271f5bc25137fc923482dc09845c98d7b6cc2e13d0547ed9d31"
+  },
+  "created_at_local": "2026-12-12T16:34:16.892793+08:00"
+}

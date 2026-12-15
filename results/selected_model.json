@@ -1,0 +1,73 @@
+{
+  "group": "D",
+  "config": {
+    "group": "D",
+    "name": "No weight decay",
+    "optimizer": "AdamW",
+    "dropout": 0.2,
+    "weight_decay": 0.0,
+    "positional": true,
+    "n_heads": 4,
+    "residual": true,
+    "layernorm": true,
+    "d_model": 128,
+    "d_ff": 256,
+    "n_layers": 2,
+    "max_len": 40,
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "epochs": 20,
+    "seed": 42,
+    "gradient_clip": 1.0
+  },
+  "best_epoch": 2,
+  "validation": {
+    "accuracy": 0.9047619047619048,
+    "precision": 0.905982905982906,
+    "recall": 0.7969924812030075,
+    "f1": 0.848,
+    "macro_precision": 0.905119112565921,
+    "macro_recall": 0.8778195488721805,
+    "macro_f1": 0.8893284671532846,
+    "confusion_matrix": [
+      [
+        765,
+        33
+      ],
+      [
+        81,
+        318
+      ]
+    ],
+    "classification_report": {
+      "negative": {
+        "precision": 0.9042553191489362,
+        "recall": 0.9586466165413534,
+        "f1-score": 0.9306569343065694,
+        "support": 798.0
+      },
+      "positive": {
+        "precision": 0.905982905982906,
+        "recall": 0.7969924812030075,
+        "f1-score": 0.848,
+        "support": 399.0
+      },
+      "accuracy": 0.9047619047619048,
+      "macro avg": {
+        "precision": 0.905119112565921,
+        "recall": 0.8778195488721805,
+        "f1-score": 0.8893284671532846,
+        "support": 1197.0
+      },
+      "weighted avg": {
+        "precision": 0.9048311814269261,
+        "recall": 0.9047619047619048,
+        "f1-score": 0.9031046228710461,
+        "support": 1197.0
+      }
+    },
+    "loss": 0.2840704411990262
+  },
+  "test_evaluated": false,
+  "selection_rule": "Highest validation Macro-F1; tie: lower validation CE loss"
+}

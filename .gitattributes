@@ -1,0 +1,2 @@
+# Preserve experiment hashes and UTF-8 data exactly across Windows/Linux clones.
+* -text

@@ -1,0 +1,79 @@
+{
+  "group": "M",
+  "config_seed42": {
+    "group": "M",
+    "name": "PE scale 0.1; attention pooling; positive weight 1.0",
+    "optimizer": "AdamW",
+    "dropout": 0.2,
+    "weight_decay": 0.01,
+    "label_smoothing": 0.1,
+    "positional": true,
+    "n_heads": 4,
+    "residual": true,
+    "layernorm": true,
+    "d_model": 128,
+    "d_ff": 256,
+    "n_layers": 2,
+    "max_len": 40,
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "epochs": 20,
+    "seed": 42,
+    "gradient_clip": 1.0,
+    "position_scale": 0.1,
+    "pooling": "attention",
+    "positive_class_weight": 1.0
+  },
+  "checkpoint_seed42": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_improvement_study\\seed_42\\M\\best.pt",
+  "validation_macro_f1_mean": 0.8894508172065875,
+  "validation_macro_f1_sample_std": 0.003554115959202103,
+  "new_independent_test_result_available": false,
+  "five_seed_validation_comparison": [
+    {
+      "phase": "combined",
+      "group": "A",
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "accuracy_mean": 0.8970760233918128,
+      "accuracy_sample_std": 0.006262878801667946,
+      "precision_mean": 0.87567387399033,
+      "precision_sample_std": 0.023939697282733652,
+      "recall_mean": 0.8065162907268169,
+      "recall_sample_std": 0.010981905914890564,
+      "f1_mean": 0.8394150941931823,
+      "f1_sample_std": 0.007189565244130408,
+      "macro_f1_mean": 0.8818342331767198,
+      "macro_f1_sample_std": 0.006158237941055341,
+      "loss_mean": 0.2725934760811534,
+      "loss_sample_std": 0.007384819421695104
+    },
+    {
+      "phase": "combined",
+      "group": "M",
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "accuracy_mean": 0.9000835421888054,
+      "accuracy_sample_std": 0.00503337354432485,
+      "precision_mean": 0.8728892799228264,
+      "precision_sample_std": 0.015622936441488659,
+      "recall_mean": 0.8200501253132831,
+      "recall_sample_std": 0.01497480626194453,
+      "f1_mean": 0.8454733054271513,
+      "f1_sample_std": 0.007502925471515865,
+      "macro_f1_mean": 0.8858182869904583,
+      "macro_f1_sample_std": 0.00557340376909033,
+      "loss_mean": 0.2745986823748825,
+      "loss_sample_std": 0.0028687345653290023
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "started_utc": "2026-12-06T07:09:07.732759+00:00",
+  "status": "completed",
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "label_smoothing": 0.1,
+  "groups": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+  ],
+  "epochs_per_run": 20,
+  "reused_A_runs": 3,
+  "additional_B_to_H_runs": 21,
+  "test_evaluated": false,
+  "data_fingerprint": "04b7c5e6f575b2df7f6dfbd0c16eba3ff798fa93e278656958c364bf8cd18bb9",
+  "run_script_sha256": "77002d5396735c778b842a555afabb35f0b605a3b2ac816c9b0b153083dd2f51",
+  "reused_sources": {
+    "42": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_regularization_followup\\ls_01\\seed_42",
+    "43": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_regularization_followup\\ls_01\\seed_43",
+    "44": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_regularization_followup\\ls_01\\seed_44"
+  },
+  "completed_utc": "2026-12-06T07:12:28.487387+00:00",
+  "completed_runs": 24
+}

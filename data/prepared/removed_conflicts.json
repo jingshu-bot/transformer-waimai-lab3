@@ -1,0 +1,72 @@
+[
+  {
+    "source_row_id": 981,
+    "label": 1,
+    "review": "味道还可以。"
+  },
+  {
+    "source_row_id": 1207,
+    "label": 1,
+    "review": "不错很好吃"
+  },
+  {
+    "source_row_id": 1211,
+    "label": 1,
+    "review": "就是有点慢"
+  },
+  {
+    "source_row_id": 1459,
+    "label": 1,
+    "review": "不怎么好吃"
+  },
+  {
+    "source_row_id": 1469,
+    "label": 1,
+    "review": "送的挺快的"
+  },
+  {
+    "source_row_id": 1772,
+    "label": 1,
+    "review": "速度有点慢"
+  },
+  {
+    "source_row_id": 3222,
+    "label": 1,
+    "review": "还是不错的"
+  },
+  {
+    "source_row_id": 4410,
+    "label": 0,
+    "review": "味道还可以。"
+  },
+  {
+    "source_row_id": 5019,
+    "label": 0,
+    "review": "就是有点慢"
+  },
+  {
+    "source_row_id": 7048,
+    "label": 0,
+    "review": "还是不错的"
+  },
+  {
+    "source_row_id": 8330,
+    "label": 0,
+    "review": "送的挺快的"
+  },
+  {
+    "source_row_id": 8543,
+    "label": 0,
+    "review": "不错很好吃"
+  },
+  {
+    "source_row_id": 8941,
+    "label": 0,
+    "review": "不怎么好吃"
+  },
+  {
+    "source_row_id": 11367,
+    "label": 0,
+    "review": "速度有点慢"
+  }
+]

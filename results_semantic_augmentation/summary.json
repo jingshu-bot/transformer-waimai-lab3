@@ -1,0 +1,89 @@
+{
+  "groups": [
+    {
+      "group": "M",
+      "natural_validation_accuracy_mean": 0.9033695349484822,
+      "natural_validation_accuracy_sample_std": 0.0029339052500286364,
+      "natural_validation_macro_f1_mean": 0.8894508172065875,
+      "natural_validation_macro_f1_sample_std": 0.003554115959202103,
+      "diagnostic_accuracy_mean": 0.5,
+      "diagnostic_accuracy_sample_std": 0.0,
+      "diagnostic_macro_f1_mean": 0.3704251304251304,
+      "diagnostic_macro_f1_sample_std": 0.03889896682718613,
+      "pair_both_correct_mean": 0.0,
+      "pair_both_correct_sample_std": 0.0
+    },
+    {
+      "group": "S",
+      "natural_validation_accuracy_mean": 0.8989139515455306,
+      "natural_validation_accuracy_sample_std": 0.002506265664160401,
+      "natural_validation_macro_f1_mean": 0.8835558288528095,
+      "natural_validation_macro_f1_sample_std": 0.0030542697483723017,
+      "diagnostic_accuracy_mean": 0.7384259259259259,
+      "diagnostic_accuracy_sample_std": 0.22920173693493637,
+      "diagnostic_macro_f1_mean": 0.6795703583511438,
+      "diagnostic_macro_f1_sample_std": 0.31081503480221073,
+      "pair_both_correct_mean": 0.47685185185185186,
+      "pair_both_correct_sample_std": 0.45840347386987274
+    },
+    {
+      "group": "E",
+      "natural_validation_accuracy_mean": 0.9036480089111668,
+      "natural_validation_accuracy_sample_std": 0.0009646621039091491,
+      "natural_validation_macro_f1_mean": 0.8890203325754404,
+      "natural_validation_macro_f1_sample_std": 0.0017532760255149528,
+      "diagnostic_accuracy_mean": 0.5,
+      "diagnostic_accuracy_sample_std": 0.0,
+      "diagnostic_macro_f1_mean": 0.3699486812268767,
+      "diagnostic_macro_f1_sample_std": 0.06341964288842722,
+      "pair_both_correct_mean": 0.0,
+      "pair_both_correct_sample_std": 0.0
+    },
+    {
+      "group": "I",
+      "natural_validation_accuracy_mean": 0.9042049568365358,
+      "natural_validation_accuracy_sample_std": 0.0033763173636820265,
+      "natural_validation_macro_f1_mean": 0.8889765372825584,
+      "natural_validation_macro_f1_sample_std": 0.004409607474221755,
+      "diagnostic_accuracy_mean": 0.5,
+      "diagnostic_accuracy_sample_std": 0.0,
+      "diagnostic_macro_f1_mean": 0.3333333333333333,
+      "diagnostic_macro_f1_sample_std": 0.0,
+      "pair_both_correct_mean": 0.0,
+      "pair_both_correct_sample_std": 0.0
+    }
+  ],
+  "protocol": {
+    "created_at_local": "2026-12-14T11:13:16.383285+08:00",
+    "training_seeds": [
+      42,
+      43,
+      44
+    ],
+    "train_template_families": [
+      "expectation",
+      "expectation2",
+      "hearsay"
+    ],
+    "diagnostic_template_families": [
+      "expectation_unseen",
+      "hearsay_unseen"
+    ],
+    "augmentation_samples": 216,
+    "diagnostic_samples": 144,
+    "label_rule": "Actual final personal experience determines sentiment; earlier expectation/hearsay is superseded",
+    "annotation": "Rule-generated synthetic labels; templates inspected by assistant; no independent human verification",
+    "sampling": "Replace the last floor(20% * batch_size) original rows by synthetic samples each update; keep 75 updates/epoch, 128 max batch size and 20 epochs. Remaining natural examples follow original order.",
+    "comparison_limitation": "Augmented runs see fewer natural rows per epoch. Diagnostic templates are held out; sentiment phrases and abstract construction are shared, not a test of arbitrary syntax.",
+    "model_selection": "Only natural validation Macro-F1, tie lower ordinary CE; no diagnostic selection",
+    "data_fingerprint": "04b7c5e6f575b2df7f6dfbd0c16eba3ff798fa93e278656958c364bf8cd18bb9",
+    "test_policy": "No test data reads/inference; keep previous independent test result unchanged",
+    "test_artifact_hashes": {
+      "results_final_test\\metrics.json": "629c052658533271f5bc25137fc923482dc09845c98d7b6cc2e13d0547ed9d31",
+      "results_final_test\\model_lock.json": "cb4a334803f1310a4e351ca9bc7bdaa21a609d3986091eca140d73d42053e066"
+    },
+    "source_sha256": "0fcd3e142eb0ec952dc4cc79ccfe48c9fa2cc3296be24d49c7022e462eb9e9a6"
+  },
+  "new_test_evaluated": false,
+  "old_test_unchanged": true
+}

@@ -1,0 +1,8 @@
+{
+  "saved_predictions_verified": true,
+  "ordinary_ce_recomputed_from_logits": 0.2831556371727178,
+  "confusion_matrix_verified": true,
+  "model_and_vocab_hashes_verified": true,
+  "model_locked_before_test": true,
+  "additional_test_inference_passes": 0
+}

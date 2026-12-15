@@ -1,0 +1,84 @@
+{
+  "locked_at_local": "2026-12-06T15:37:07.067563+08:00",
+  "timezone": "Asia/Shanghai",
+  "model": "SentimentTransformer",
+  "config": {
+    "group": "A",
+    "name": "Full model",
+    "optimizer": "AdamW",
+    "dropout": 0.2,
+    "weight_decay": 0.01,
+    "label_smoothing": 0.1,
+    "positional": true,
+    "n_heads": 4,
+    "residual": true,
+    "layernorm": true,
+    "d_model": 128,
+    "d_ff": 256,
+    "n_layers": 2,
+    "max_len": 40,
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "epochs": 20,
+    "seed": 42,
+    "gradient_clip": 1.0
+  },
+  "selected_epoch": 2,
+  "checkpoint_source": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_final_ls01\\seed_42\\A\\best.pt",
+  "checkpoint_sha256": "a0301d0a7663b12ef040bf5d6f80b1c7014e00e3229c3ec8636159603115aa47",
+  "model_code_sha256": "4ac4267806fafb3efdec7262b25f4587f8759d265dd75cfa3452b29016ef6ffe",
+  "evaluation_code_sha256": "68804707ba9e463b6c3bcae42ea018cf3bbb62fad7f4e049c4bd044c6de5bf7b",
+  "vocabulary_sha256": "b815210502efe7111bd6d5d08caa99da755225e22e867a920e2eca069803400c",
+  "training_data_fingerprint": "04b7c5e6f575b2df7f6dfbd0c16eba3ff798fa93e278656958c364bf8cd18bb9",
+  "decision": "Use complete required Transformer architecture with adopted label smoothing 0.1; fix training seed 42 and the best validation Macro-F1 checkpoint before test access",
+  "decision_uses_test_results": false,
+  "prediction_rule": "argmax of two logits; no test threshold tuning",
+  "evaluation_loss": "Ordinary cross-entropy, label_smoothing=0",
+  "validation": {
+    "accuracy": 0.899749373433584,
+    "precision": 0.8907563025210085,
+    "recall": 0.7969924812030075,
+    "f1": 0.8412698412698413,
+    "macro_precision": 0.8971638655462185,
+    "macro_recall": 0.8740601503759398,
+    "macro_f1": 0.884004884004884,
+    "confusion_matrix": [
+      [
+        759,
+        39
+      ],
+      [
+        81,
+        318
+      ]
+    ],
+    "classification_report": {
+      "negative": {
+        "precision": 0.9035714285714286,
+        "recall": 0.9511278195488722,
+        "f1-score": 0.9267399267399268,
+        "support": 798.0
+      },
+      "positive": {
+        "precision": 0.8907563025210085,
+        "recall": 0.7969924812030075,
+        "f1-score": 0.8412698412698413,
+        "support": 399.0
+      },
+      "accuracy": 0.899749373433584,
+      "macro avg": {
+        "precision": 0.8971638655462185,
+        "recall": 0.8740601503759398,
+        "f1-score": 0.884004884004884,
+        "support": 1197.0
+      },
+      "weighted avg": {
+        "precision": 0.8992997198879552,
+        "recall": 0.899749373433584,
+        "f1-score": 0.8982498982498982,
+        "support": 1197.0
+      }
+    },
+    "loss": 0.2595746415599546
+  }
+}

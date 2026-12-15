@@ -1,0 +1,27 @@
+{
+  "started_utc": "2026-12-06T06:47:02.360484+00:00",
+  "python": "3.12.3",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "torch": "2.7.1+cu126",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scikit-learn": "1.5.1",
+    "jieba": "0.42.1",
+    "matplotlib": "3.9.2"
+  },
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "cuda_runtime": "12.6",
+  "deterministic_algorithms": true,
+  "precision": "float32; TF32 disabled; no AMP",
+  "torch_num_threads": 4,
+  "data_fingerprint": "04b7c5e6f575b2df7f6dfbd0c16eba3ff798fa93e278656958c364bf8cd18bb9",
+  "selection_rule": "Highest validation Macro-F1; tie: lower validation CE loss",
+  "test_policy": "No test data is loaded by this program",
+  "source_sha256": {
+    "model.py": "4ac4267806fafb3efdec7262b25f4587f8759d265dd75cfa3452b29016ef6ffe",
+    "prepare_data.py": "7678fcbc430c28f957ec30bb66f3a95ad995a9e514fb6066bce7b7937978e43c",
+    "run_experiments.py": "faf99526f8d257193bc21a5c5fb6ed0ca4bd8defeafc9f3bb58ea36a48671588"
+  }
+}

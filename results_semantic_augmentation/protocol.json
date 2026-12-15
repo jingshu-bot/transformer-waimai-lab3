@@ -1,0 +1,31 @@
+{
+  "created_at_local": "2026-12-14T11:13:16.383285+08:00",
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "train_template_families": [
+    "expectation",
+    "expectation2",
+    "hearsay"
+  ],
+  "diagnostic_template_families": [
+    "expectation_unseen",
+    "hearsay_unseen"
+  ],
+  "augmentation_samples": 216,
+  "diagnostic_samples": 144,
+  "label_rule": "Actual final personal experience determines sentiment; earlier expectation/hearsay is superseded",
+  "annotation": "Rule-generated synthetic labels; templates inspected by assistant; no independent human verification",
+  "sampling": "Replace the last floor(20% * batch_size) original rows by synthetic samples each update; keep 75 updates/epoch, 128 max batch size and 20 epochs. Remaining natural examples follow original order.",
+  "comparison_limitation": "Augmented runs see fewer natural rows per epoch. Diagnostic templates are held out; sentiment phrases and abstract construction are shared, not a test of arbitrary syntax.",
+  "model_selection": "Only natural validation Macro-F1, tie lower ordinary CE; no diagnostic selection",
+  "data_fingerprint": "04b7c5e6f575b2df7f6dfbd0c16eba3ff798fa93e278656958c364bf8cd18bb9",
+  "test_policy": "No test data reads/inference; keep previous independent test result unchanged",
+  "test_artifact_hashes": {
+    "results_final_test\\metrics.json": "629c052658533271f5bc25137fc923482dc09845c98d7b6cc2e13d0547ed9d31",
+    "results_final_test\\model_lock.json": "cb4a334803f1310a4e351ca9bc7bdaa21a609d3986091eca140d73d42053e066"
+  },
+  "source_sha256": "0fcd3e142eb0ec952dc4cc79ccfe48c9fa2cc3296be24d49c7022e462eb9e9a6"
+}

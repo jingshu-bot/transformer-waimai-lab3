@@ -1,0 +1,83 @@
+{
+  "config": {
+    "group": "I",
+    "name": "Embedding mean pooling classifier",
+    "optimizer": "AdamW",
+    "dropout": 0.2,
+    "weight_decay": 0.01,
+    "label_smoothing": 0.1,
+    "d_model": 128,
+    "max_len": 40,
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "epochs": 20,
+    "seed": 42,
+    "gradient_clip": 1.0
+  },
+  "best_epoch": 2,
+  "validation": {
+    "accuracy": 0.9072681704260651,
+    "precision": 0.8913043478260869,
+    "recall": 0.8220551378446115,
+    "f1": 0.8552803129074316,
+    "macro_precision": 0.9028294959878324,
+    "macro_recall": 0.8859649122807017,
+    "macro_f1": 0.8935282941304215,
+    "confusion_matrix": [
+      [
+        758,
+        40
+      ],
+      [
+        71,
+        328
+      ]
+    ],
+    "classification_report": {
+      "negative": {
+        "precision": 0.9143546441495778,
+        "recall": 0.949874686716792,
+        "f1-score": 0.9317762753534112,
+        "support": 798.0
+      },
+      "positive": {
+        "precision": 0.8913043478260869,
+        "recall": 0.8220551378446115,
+        "f1-score": 0.8552803129074316,
+        "support": 399.0
+      },
+      "accuracy": 0.9072681704260651,
+      "macro avg": {
+        "precision": 0.9028294959878324,
+        "recall": 0.8859649122807017,
+        "f1-score": 0.8935282941304215,
+        "support": 1197.0
+      },
+      "weighted avg": {
+        "precision": 0.9066712120417475,
+        "recall": 0.9072681704260651,
+        "f1-score": 0.9062776212047513,
+        "support": 1197.0
+      }
+    },
+    "loss": 0.2774868282359545
+  },
+  "epochs_completed": 20,
+  "parameter_count": 533378,
+  "initial_common_parameter_sha256": "7e76a10f522f294c98f4d200bf1bec0a789ecbf225d191e07b923eff49868896",
+  "data_fingerprint": "04b7c5e6f575b2df7f6dfbd0c16eba3ff798fa93e278656958c364bf8cd18bb9",
+  "training_seconds": 3.2909724000001006,
+  "peak_gpu_allocated_mb": 83.17431640625,
+  "test_evaluated": false,
+  "model_class": "MeanPoolingBaseline",
+  "initialization_info": {
+    "method": "Shared embedding and classifier copied from a fresh random A initialization",
+    "reference_common_parameter_sha256": "8cb2e9c842d4425920817ff6ebb344da5eff117b5d05499ae7d2eafbad55d0d0",
+    "trained_reference_weights_used": false
+  },
+  "loss_definitions": {
+    "train_loss": "Cross-entropy with configured label_smoothing; train mode",
+    "train_unsmoothed_loss": "Ordinary cross-entropy on the same train-mode logits",
+    "validation_loss": "Ordinary cross-entropy, label_smoothing=0; eval mode"
+  }
+}

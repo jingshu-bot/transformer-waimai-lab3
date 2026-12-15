@@ -1,0 +1,94 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "fixed_data_split_seed": 42,
+  "aggregate": {
+    "0.2": {
+      "accuracy": {
+        "mean": 0.9008632692843218,
+        "sample_std": 0.002102432312801686
+      },
+      "precision": {
+        "mean": 0.8799593787335723,
+        "sample_std": 0.00794877141376339
+      },
+      "recall": {
+        "mean": 0.8137009189640768,
+        "sample_std": 0.011301377826623823
+      },
+      "f1": {
+        "mean": 0.8454683050057067,
+        "sample_std": 0.004037184999835671
+      },
+      "macro_f1": {
+        "mean": 0.8862439676271702,
+        "sample_std": 0.00265770448648731
+      },
+      "loss": {
+        "mean": 0.28982836288583874,
+        "sample_std": 0.010310363188107385
+      },
+      "last_train_loss": {
+        "mean": 0.045372274264318835,
+        "sample_std": 0.0032433073805557306
+      },
+      "last_val_loss": {
+        "mean": 0.8258876901455027,
+        "sample_std": 0.04922157486649851
+      },
+      "last_val_macro_f1": {
+        "mean": 0.8528499833451146,
+        "sample_std": 0.0016558046648241793
+      }
+    },
+    "0.3": {
+      "accuracy": {
+        "mean": 0.9016986911723753,
+        "sample_std": 0.0033763173636820174
+      },
+      "precision": {
+        "mean": 0.890016048607421,
+        "sample_std": 0.037177920504773
+      },
+      "recall": {
+        "mean": 0.8070175438596491,
+        "sample_std": 0.039389056755643415
+      },
+      "f1": {
+        "mean": 0.8453521956970232,
+        "sample_std": 0.007764236474409761
+      },
+      "macro_f1": {
+        "mean": 0.8866223599465064,
+        "sample_std": 0.004318844031330374
+      },
+      "loss": {
+        "mean": 0.30068697779333314,
+        "sample_std": 0.002579657611684352
+      },
+      "last_train_loss": {
+        "mean": 0.061655614490074916,
+        "sample_std": 0.00033160002051464525
+      },
+      "last_val_loss": {
+        "mean": 0.7637266213765752,
+        "sample_std": 0.05448741715607472
+      },
+      "last_val_macro_f1": {
+        "mean": 0.8546542062120421,
+        "sample_std": 0.0033157896140128466
+      }
+    }
+  },
+  "paired_macro_f1_deltas_pp": [
+    0.6391150972716697,
+    -0.5261558428614088,
+    0.0005584413905523888
+  ],
+  "mean_macro_f1_delta_pp": 0.037839231933604424,
+  "test_evaluated": false,
+  "checks": "20 epochs per run; saved-prediction metrics; best epochs; same data, labels, initial parameters and configs except dropout within each seed"
+}

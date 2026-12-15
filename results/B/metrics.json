@@ -1,0 +1,77 @@
+{
+  "config": {
+    "group": "B",
+    "name": "Adam optimizer",
+    "optimizer": "Adam",
+    "dropout": 0.2,
+    "weight_decay": 0.01,
+    "positional": true,
+    "n_heads": 4,
+    "residual": true,
+    "layernorm": true,
+    "d_model": 128,
+    "d_ff": 256,
+    "n_layers": 2,
+    "max_len": 40,
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "epochs": 20,
+    "seed": 42,
+    "gradient_clip": 1.0
+  },
+  "best_epoch": 15,
+  "validation": {
+    "accuracy": 0.898078529657477,
+    "precision": 0.863517060367454,
+    "recall": 0.8245614035087719,
+    "f1": 0.8435897435897436,
+    "macro_precision": 0.8888663733209818,
+    "macro_recall": 0.8796992481203008,
+    "macro_f1": 0.8840005719187876,
+    "confusion_matrix": [
+      [
+        746,
+        52
+      ],
+      [
+        70,
+        329
+      ]
+    ],
+    "classification_report": {
+      "negative": {
+        "precision": 0.9142156862745098,
+        "recall": 0.9348370927318296,
+        "f1-score": 0.9244114002478315,
+        "support": 798.0
+      },
+      "positive": {
+        "precision": 0.863517060367454,
+        "recall": 0.8245614035087719,
+        "f1-score": 0.8435897435897436,
+        "support": 399.0
+      },
+      "accuracy": 0.898078529657477,
+      "macro avg": {
+        "precision": 0.8888663733209818,
+        "recall": 0.8796992481203008,
+        "f1-score": 0.8840005719187876,
+        "support": 1197.0
+      },
+      "weighted avg": {
+        "precision": 0.8973161443054911,
+        "recall": 0.898078529657477,
+        "f1-score": 0.897470848028469,
+        "support": 1197.0
+      }
+    },
+    "loss": 0.26755168663031276
+  },
+  "epochs_completed": 20,
+  "parameter_count": 798338,
+  "initial_common_parameter_sha256": "8cb2e9c842d4425920817ff6ebb344da5eff117b5d05499ae7d2eafbad55d0d0",
+  "data_fingerprint": "04b7c5e6f575b2df7f6dfbd0c16eba3ff798fa93e278656958c364bf8cd18bb9",
+  "training_seconds": 9.627792100000079,
+  "peak_gpu_allocated_mb": 171.3125,
+  "test_evaluated": false
+}

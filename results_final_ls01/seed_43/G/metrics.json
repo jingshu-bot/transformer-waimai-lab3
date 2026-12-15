@@ -1,0 +1,83 @@
+{
+  "config": {
+    "group": "G",
+    "name": "No residual connections",
+    "optimizer": "AdamW",
+    "dropout": 0.2,
+    "weight_decay": 0.01,
+    "label_smoothing": 0.1,
+    "positional": true,
+    "n_heads": 4,
+    "residual": false,
+    "layernorm": true,
+    "d_model": 128,
+    "d_ff": 256,
+    "n_layers": 2,
+    "max_len": 40,
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "epochs": 20,
+    "seed": 43,
+    "gradient_clip": 1.0
+  },
+  "best_epoch": 2,
+  "validation": {
+    "accuracy": 0.9047619047619048,
+    "precision": 0.888283378746594,
+    "recall": 0.8170426065162907,
+    "f1": 0.8511749347258486,
+    "macro_precision": 0.9001657857588392,
+    "macro_recall": 0.8828320802005012,
+    "macro_f1": 0.8905751823506393,
+    "confusion_matrix": [
+      [
+        757,
+        41
+      ],
+      [
+        73,
+        326
+      ]
+    ],
+    "classification_report": {
+      "negative": {
+        "precision": 0.9120481927710843,
+        "recall": 0.9486215538847118,
+        "f1-score": 0.9299754299754299,
+        "support": 798.0
+      },
+      "positive": {
+        "precision": 0.888283378746594,
+        "recall": 0.8170426065162907,
+        "f1-score": 0.8511749347258486,
+        "support": 399.0
+      },
+      "accuracy": 0.9047619047619048,
+      "macro avg": {
+        "precision": 0.9001657857588392,
+        "recall": 0.8828320802005012,
+        "f1-score": 0.8905751823506393,
+        "support": 1197.0
+      },
+      "weighted avg": {
+        "precision": 0.9041265880962542,
+        "recall": 0.9047619047619048,
+        "f1-score": 0.9037085982255695,
+        "support": 1197.0
+      }
+    },
+    "loss": 0.27453177315848215
+  },
+  "epochs_completed": 20,
+  "parameter_count": 798338,
+  "initial_common_parameter_sha256": "e065356366b757ab8b0a05f824c8c9cd71907a055bc1424338dadbc877882c03",
+  "data_fingerprint": "04b7c5e6f575b2df7f6dfbd0c16eba3ff798fa93e278656958c364bf8cd18bb9",
+  "training_seconds": 9.162615000000187,
+  "peak_gpu_allocated_mb": 170.68798828125,
+  "test_evaluated": false,
+  "loss_definitions": {
+    "train_loss": "Cross-entropy with configured label_smoothing; train mode",
+    "train_unsmoothed_loss": "Ordinary cross-entropy on the same train-mode logits",
+    "validation_loss": "Ordinary cross-entropy, label_smoothing=0; eval mode"
+  }
+}

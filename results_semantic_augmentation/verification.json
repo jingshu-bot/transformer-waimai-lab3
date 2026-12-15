@@ -1,0 +1,11 @@
+{
+  "fixed_template_families_disjoint": true,
+  "anchors_from_train_only": true,
+  "diagnostic_metrics_independently_recomputed": true,
+  "three_augmented_checkpoints_replayed": true,
+  "unknown_fraction": {
+    "augmentation": 0.0,
+    "diagnostic": 0.036585365853658534
+  },
+  "independent_human_annotation": false
+}

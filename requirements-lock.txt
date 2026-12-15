@@ -1,0 +1,7 @@
+torch==2.7.1+cu126
+jieba==0.42.1
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.5.1
+matplotlib==3.9.2
+sympy==1.14.0

@@ -1,0 +1,1082 @@
+[
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_0_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_0_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_0_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_0_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_0_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_0_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_1_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_1_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_1_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_1_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_1_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_1_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_2_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_2_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_2_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_2_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_2_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_2_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_3_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_3_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_3_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_3_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_3_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_3_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_4_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_4_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_4_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_4_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_4_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_4_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_5_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_5_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_5_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_5_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_5_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation2_5_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_0_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_0_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_0_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_0_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_0_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_0_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_1_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_1_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_1_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_1_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_1_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_1_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_2_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_2_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_2_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_2_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_2_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_2_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_3_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_3_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_3_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_3_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_3_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_3_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_4_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_4_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_4_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_4_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_4_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_4_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_5_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_5_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_5_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_5_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_5_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "expectation_5_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_0_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_0_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_0_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_0_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_0_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_0_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_1_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_1_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_1_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_1_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_1_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_1_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_2_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_2_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_2_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_2_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_2_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_2_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_3_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_3_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_3_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_3_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_3_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_3_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_4_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_4_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_4_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_4_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_4_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_4_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_5_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_5_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_5_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_5_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_5_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "augmentation",
+    "pair_id": "hearsay_5_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_0_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_0_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_0_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_0_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_0_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_0_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_1_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_1_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_1_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_1_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_1_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_1_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_2_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_2_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_2_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_2_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_2_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_2_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_3_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_3_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_3_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_3_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_3_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_3_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_4_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_4_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_4_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_4_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_4_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_4_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_5_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_5_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_5_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_5_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_5_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "expectation_unseen_5_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_0_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_0_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_0_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_0_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_0_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_0_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_1_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_1_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_1_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_1_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_1_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_1_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_2_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_2_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_2_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_2_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_2_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_2_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_3_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_3_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_3_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_3_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_3_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_3_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_4_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_4_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_4_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_4_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_4_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_4_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_5_0",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_5_1",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_5_2",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_5_3",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_5_4",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  },
+  {
+    "partition": "diagnostic",
+    "pair_id": "hearsay_unseen_5_5",
+    "same_token_multiset": true,
+    "same_id_multiset": true
+  }
+]

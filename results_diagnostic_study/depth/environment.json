@@ -1,0 +1,13 @@
+{
+  "torch": "2.7.1+cu126",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "data_fingerprint": "04b7c5e6f575b2df7f6dfbd0c16eba3ff798fa93e278656958c364bf8cd18bb9",
+  "source_sha256": {
+    "run_experiments.py": "b28ad0433479c74ac72f4a002758e5df45d6ab0a71cde9f5b5d786400e583b42",
+    "model.py": "4ac4267806fafb3efdec7262b25f4587f8759d265dd75cfa3452b29016ef6ffe",
+    "diagnostic_protocol.py": "e6174d19a0009458b189ab0448f9eb997bc200237ad698550e41747dd007c703",
+    "run_depth_study.py": "a58467d33da2762685e7684e01a805be6c89fdca09bc70eae86146f4cc8c027e"
+  },
+  "test_evaluated": false
+}

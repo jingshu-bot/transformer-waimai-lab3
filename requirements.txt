@@ -1,0 +1,8 @@
+# Install CUDA PyTorch first with the command in README.md.
+torch==2.7.1
+jieba==0.42.1
+numpy
+pandas
+scikit-learn
+matplotlib
+
