@@ -1,0 +1,674 @@
+[
+  {
+    "candidate": "S06",
+    "config": {
+      "width": 64,
+      "heads": 4,
+      "ff_width": 128,
+      "layers": 2,
+      "dropout": 0.2,
+      "positional": true,
+      "position_scale": 0.1,
+      "residual": true,
+      "normalization": true,
+      "optimizer": "AdamW",
+      "weight_decay": 0.01,
+      "learning_rate": 0.0003,
+      "label_smoothing": 0.05,
+      "batch_size": 128,
+      "max_len": 40,
+      "max_epochs": 25,
+      "patience": 4,
+      "warmup_fraction": 0.05,
+      "gradient_clip": 1.0,
+      "seed": 42,
+      "norm_order": "pre",
+      "position_kind": "sinusoidal",
+      "pooling": "meanmax",
+      "positive_weight": 1.0,
+      "min_freq": 2
+    },
+    "validation": {
+      "accuracy": 0.8989139515455304,
+      "precision": 0.8638743455497382,
+      "recall": 0.8270676691729323,
+      "f1": 0.8450704225352113,
+      "macro_f1": 0.8850274617325777,
+      "confusion_matrix": [
+        [
+          746,
+          52
+        ],
+        [
+          69,
+          330
+        ]
+      ],
+      "loss": 0.27835097908973694
+    },
+    "best_epoch": 5,
+    "epochs": 9,
+    "parameter_count": 342082,
+    "initial_hash": "a18cb8f67880a02890f30ea8032b5dc3271caeefaebff8bf8293fd5164888840",
+    "fingerprint": "f5e2ecdea80ffc9cdb34cccbf6bb2d1dac50a8afc236702ea28c2bed973ccb0a",
+    "seconds": 5.347839099995326,
+    "test_evaluated": false,
+    "folder": "D:\\CodexTaskCache\\lab3-search-20261217\\screen\\S06"
+  },
+  {
+    "candidate": "S11",
+    "config": {
+      "width": 128,
+      "heads": 4,
+      "ff_width": 256,
+      "layers": 4,
+      "dropout": 0.1,
+      "positional": true,
+      "position_scale": 1.0,
+      "residual": true,
+      "normalization": true,
+      "optimizer": "AdamW",
+      "weight_decay": 0.01,
+      "learning_rate": 0.0003,
+      "label_smoothing": 0.05,
+      "batch_size": 128,
+      "max_len": 40,
+      "max_epochs": 25,
+      "patience": 4,
+      "warmup_fraction": 0.05,
+      "gradient_clip": 1.0,
+      "seed": 42,
+      "norm_order": "post",
+      "position_kind": "learned",
+      "pooling": "meanmax",
+      "positive_weight": 1.0,
+      "min_freq": 2
+    },
+    "validation": {
+      "accuracy": 0.9005847953216374,
+      "precision": 0.9093567251461988,
+      "recall": 0.7794486215538847,
+      "f1": 0.8394062078272605,
+      "macro_f1": 0.8837079435990507,
+      "confusion_matrix": [
+        [
+          767,
+          31
+        ],
+        [
+          88,
+          311
+        ]
+      ],
+      "loss": 0.2683752775192261
+    },
+    "best_epoch": 2,
+    "epochs": 6,
+    "parameter_count": 1101570,
+    "initial_hash": "6e0ed40c842e4f99256c54d74277c91aad4054ec14a035a1b479033bf9eceb3b",
+    "fingerprint": "f5e2ecdea80ffc9cdb34cccbf6bb2d1dac50a8afc236702ea28c2bed973ccb0a",
+    "seconds": 6.635407499998109,
+    "test_evaluated": false,
+    "folder": "D:\\CodexTaskCache\\lab3-search-20261217\\screen\\S11"
+  },
+  {
+    "candidate": "S10",
+    "config": {
+      "width": 128,
+      "heads": 4,
+      "ff_width": 256,
+      "layers": 4,
+      "dropout": 0.2,
+      "positional": true,
+      "position_scale": 1.0,
+      "residual": true,
+      "normalization": true,
+      "optimizer": "AdamW",
+      "weight_decay": 0.01,
+      "learning_rate": 0.0003,
+      "label_smoothing": 0.05,
+      "batch_size": 128,
+      "max_len": 40,
+      "max_epochs": 25,
+      "patience": 4,
+      "warmup_fraction": 0.05,
+      "gradient_clip": 1.0,
+      "seed": 42,
+      "norm_order": "pre",
+      "position_kind": "learned",
+      "pooling": "mean",
+      "positive_weight": 1.0,
+      "min_freq": 1
+    },
+    "validation": {
+      "accuracy": 0.8955722639933166,
+      "precision": 0.8549222797927462,
+      "recall": 0.8270676691729323,
+      "f1": 0.8407643312101911,
+      "macro_f1": 0.8815381631190794,
+      "confusion_matrix": [
+        [
+          742,
+          56
+        ],
+        [
+          69,
+          330
+        ]
+      ],
+      "loss": 0.35078173875808716
+    },
+    "best_epoch": 7,
+    "epochs": 11,
+    "parameter_count": 1472386,
+    "initial_hash": "e77ef68c0a3aae026f1e191d2dba5e445dd91a33194398c0bbb3550f70d523a3",
+    "fingerprint": "9a3df45eb39052d9c3c684e3b54e5831e05c550e5a3d93bfbbf6cd2a014315e2",
+    "seconds": 10.79433749999589,
+    "test_evaluated": false,
+    "folder": "D:\\CodexTaskCache\\lab3-search-20261217\\screen\\S10"
+  },
+  {
+    "candidate": "S04",
+    "config": {
+      "width": 128,
+      "heads": 4,
+      "ff_width": 256,
+      "layers": 4,
+      "dropout": 0.1,
+      "positional": true,
+      "position_scale": 1.0,
+      "residual": true,
+      "normalization": true,
+      "optimizer": "AdamW",
+      "weight_decay": 0.01,
+      "learning_rate": 0.0003,
+      "label_smoothing": 0.05,
+      "batch_size": 128,
+      "max_len": 40,
+      "max_epochs": 25,
+      "patience": 4,
+      "warmup_fraction": 0.05,
+      "gradient_clip": 1.0,
+      "seed": 42,
+      "norm_order": "pre",
+      "position_kind": "learned",
+      "pooling": "mean",
+      "positive_weight": 1.0,
+      "min_freq": 2
+    },
+    "validation": {
+      "accuracy": 0.8955722639933166,
+      "precision": 0.8663101604278075,
+      "recall": 0.8120300751879699,
+      "f1": 0.8382923673997412,
+      "macro_f1": 0.8805897370619928,
+      "confusion_matrix": [
+        [
+          748,
+          50
+        ],
+        [
+          75,
+          324
+        ]
+      ],
+      "loss": 0.32261747121810913
+    },
+    "best_epoch": 5,
+    "epochs": 9,
+    "parameter_count": 1068930,
+    "initial_hash": "56715e93b295efb7273035b4d629ff4c2481e69e6e3d2e207e203671434626cb",
+    "fingerprint": "f5e2ecdea80ffc9cdb34cccbf6bb2d1dac50a8afc236702ea28c2bed973ccb0a",
+    "seconds": 9.083532300006482,
+    "test_evaluated": false,
+    "folder": "D:\\CodexTaskCache\\lab3-search-20261217\\screen\\S04"
+  },
+  {
+    "candidate": "S02",
+    "config": {
+      "width": 128,
+      "heads": 4,
+      "ff_width": 256,
+      "layers": 4,
+      "dropout": 0.1,
+      "positional": true,
+      "position_scale": 0.1,
+      "residual": true,
+      "normalization": true,
+      "optimizer": "AdamW",
+      "weight_decay": 0.01,
+      "learning_rate": 0.0003,
+      "label_smoothing": 0.05,
+      "batch_size": 128,
+      "max_len": 40,
+      "max_epochs": 25,
+      "patience": 4,
+      "warmup_fraction": 0.05,
+      "gradient_clip": 1.0,
+      "seed": 42,
+      "norm_order": "pre",
+      "position_kind": "sinusoidal",
+      "pooling": "cls",
+      "positive_weight": 1.0,
+      "min_freq": 2
+    },
+    "validation": {
+      "accuracy": 0.8955722639933166,
+      "precision": 0.8682795698924731,
+      "recall": 0.8095238095238095,
+      "f1": 0.8378728923476005,
+      "macro_f1": 0.8804275121010954,
+      "confusion_matrix": [
+        [
+          749,
+          49
+        ],
+        [
+          76,
+          323
+        ]
+      ],
+      "loss": 0.28649815917015076
+    },
+    "best_epoch": 3,
+    "epochs": 7,
+    "parameter_count": 1063682,
+    "initial_hash": "3e401c8d745f45729132bde23d2b5f8e977bae1aaf80c391b738d56283d474e4",
+    "fingerprint": "f5e2ecdea80ffc9cdb34cccbf6bb2d1dac50a8afc236702ea28c2bed973ccb0a",
+    "seconds": 6.707945200003451,
+    "test_evaluated": false,
+    "folder": "D:\\CodexTaskCache\\lab3-search-20261217\\screen\\S02"
+  },
+  {
+    "candidate": "S08",
+    "config": {
+      "width": 128,
+      "heads": 4,
+      "ff_width": 256,
+      "layers": 4,
+      "dropout": 0.1,
+      "positional": true,
+      "position_scale": 0.1,
+      "residual": true,
+      "normalization": true,
+      "optimizer": "AdamW",
+      "weight_decay": 0.01,
+      "learning_rate": 0.0003,
+      "label_smoothing": 0.05,
+      "batch_size": 128,
+      "max_len": 40,
+      "max_epochs": 25,
+      "patience": 4,
+      "warmup_fraction": 0.05,
+      "gradient_clip": 1.0,
+      "seed": 42,
+      "norm_order": "pre",
+      "position_kind": "sinusoidal",
+      "pooling": "mean",
+      "positive_weight": 1.25,
+      "min_freq": 2
+    },
+    "validation": {
+      "accuracy": 0.8947368421052632,
+      "precision": 0.856396866840731,
+      "recall": 0.8220551378446115,
+      "f1": 0.8388746803069054,
+      "macro_f1": 0.8803554542973733,
+      "confusion_matrix": [
+        [
+          743,
+          55
+        ],
+        [
+          71,
+          328
+        ]
+      ],
+      "loss": 0.32162272930145264
+    },
+    "best_epoch": 5,
+    "epochs": 9,
+    "parameter_count": 1063682,
+    "initial_hash": "3e401c8d745f45729132bde23d2b5f8e977bae1aaf80c391b738d56283d474e4",
+    "fingerprint": "f5e2ecdea80ffc9cdb34cccbf6bb2d1dac50a8afc236702ea28c2bed973ccb0a",
+    "seconds": 8.195038599995314,
+    "test_evaluated": false,
+    "folder": "D:\\CodexTaskCache\\lab3-search-20261217\\screen\\S08"
+  },
+  {
+    "candidate": "S07",
+    "config": {
+      "width": 128,
+      "heads": 4,
+      "ff_width": 256,
+      "layers": 4,
+      "dropout": 0.2,
+      "positional": true,
+      "position_scale": 0.1,
+      "residual": true,
+      "normalization": true,
+      "optimizer": "AdamW",
+      "weight_decay": 0.01,
+      "learning_rate": 0.0001,
+      "label_smoothing": 0.05,
+      "batch_size": 128,
+      "max_len": 40,
+      "max_epochs": 25,
+      "patience": 4,
+      "warmup_fraction": 0.05,
+      "gradient_clip": 1.0,
+      "seed": 42,
+      "norm_order": "pre",
+      "position_kind": "sinusoidal",
+      "pooling": "mean",
+      "positive_weight": 1.0,
+      "min_freq": 2
+    },
+    "validation": {
+      "accuracy": 0.8947368421052632,
+      "precision": 0.8582677165354331,
+      "recall": 0.8195488721804511,
+      "f1": 0.8384615384615385,
+      "macro_f1": 0.8801973119816986,
+      "confusion_matrix": [
+        [
+          744,
+          54
+        ],
+        [
+          72,
+          327
+        ]
+      ],
+      "loss": 0.33242297172546387
+    },
+    "best_epoch": 12,
+    "epochs": 16,
+    "parameter_count": 1063682,
+    "initial_hash": "3e401c8d745f45729132bde23d2b5f8e977bae1aaf80c391b738d56283d474e4",
+    "fingerprint": "f5e2ecdea80ffc9cdb34cccbf6bb2d1dac50a8afc236702ea28c2bed973ccb0a",
+    "seconds": 15.07819390000077,
+    "test_evaluated": false,
+    "folder": "D:\\CodexTaskCache\\lab3-search-20261217\\screen\\S07"
+  },
+  {
+    "candidate": "S12",
+    "config": {
+      "width": 128,
+      "heads": 4,
+      "ff_width": 256,
+      "layers": 4,
+      "dropout": 0.2,
+      "positional": true,
+      "position_scale": 0.1,
+      "residual": true,
+      "normalization": true,
+      "optimizer": "AdamW",
+      "weight_decay": 0.01,
+      "learning_rate": 0.001,
+      "label_smoothing": 0.05,
+      "batch_size": 128,
+      "max_len": 40,
+      "max_epochs": 25,
+      "patience": 4,
+      "warmup_fraction": 0.05,
+      "gradient_clip": 1.0,
+      "seed": 42,
+      "norm_order": "pre",
+      "position_kind": "sinusoidal",
+      "pooling": "meanmax",
+      "positive_weight": 1.0,
+      "min_freq": 2
+    },
+    "validation": {
+      "accuracy": 0.8972431077694235,
+      "precision": 0.8988439306358381,
+      "recall": 0.7794486215538847,
+      "f1": 0.8348993288590604,
+      "macro_f1": 0.8801543339261948,
+      "confusion_matrix": [
+        [
+          763,
+          35
+        ],
+        [
+          88,
+          311
+        ]
+      ],
+      "loss": 0.2988298833370209
+    },
+    "best_epoch": 3,
+    "epochs": 7,
+    "parameter_count": 1096578,
+    "initial_hash": "c670cf025f2f949eb91d3cdb3b53a6292ce7c2919fefbef6a6633d871635cc06",
+    "fingerprint": "f5e2ecdea80ffc9cdb34cccbf6bb2d1dac50a8afc236702ea28c2bed973ccb0a",
+    "seconds": 7.9679993000027025,
+    "test_evaluated": false,
+    "folder": "D:\\CodexTaskCache\\lab3-search-20261217\\screen\\S12"
+  },
+  {
+    "candidate": "S01",
+    "config": {
+      "width": 128,
+      "heads": 4,
+      "ff_width": 256,
+      "layers": 4,
+      "dropout": 0.1,
+      "positional": true,
+      "position_scale": 0.1,
+      "residual": true,
+      "normalization": true,
+      "optimizer": "AdamW",
+      "weight_decay": 0.01,
+      "learning_rate": 0.0003,
+      "label_smoothing": 0.05,
+      "batch_size": 128,
+      "max_len": 40,
+      "max_epochs": 25,
+      "patience": 4,
+      "warmup_fraction": 0.05,
+      "gradient_clip": 1.0,
+      "seed": 42,
+      "norm_order": "pre",
+      "position_kind": "sinusoidal",
+      "pooling": "mean",
+      "positive_weight": 1.0,
+      "min_freq": 2
+    },
+    "validation": {
+      "accuracy": 0.8964076858813701,
+      "precision": 0.8962536023054755,
+      "recall": 0.7794486215538847,
+      "f1": 0.8337801608579088,
+      "macro_f1": 0.8792687212056535,
+      "confusion_matrix": [
+        [
+          762,
+          36
+        ],
+        [
+          88,
+          311
+        ]
+      ],
+      "loss": 0.29611003398895264
+    },
+    "best_epoch": 2,
+    "epochs": 6,
+    "parameter_count": 1063682,
+    "initial_hash": "3e401c8d745f45729132bde23d2b5f8e977bae1aaf80c391b738d56283d474e4",
+    "fingerprint": "f5e2ecdea80ffc9cdb34cccbf6bb2d1dac50a8afc236702ea28c2bed973ccb0a",
+    "seconds": 6.1497506000014255,
+    "test_evaluated": false,
+    "folder": "D:\\CodexTaskCache\\lab3-search-20261217\\screen\\S01"
+  },
+  {
+    "candidate": "S03",
+    "config": {
+      "width": 128,
+      "heads": 4,
+      "ff_width": 256,
+      "layers": 4,
+      "dropout": 0.1,
+      "positional": true,
+      "position_scale": 0.1,
+      "residual": true,
+      "normalization": true,
+      "optimizer": "AdamW",
+      "weight_decay": 0.01,
+      "learning_rate": 0.0003,
+      "label_smoothing": 0.05,
+      "batch_size": 128,
+      "max_len": 40,
+      "max_epochs": 25,
+      "patience": 4,
+      "warmup_fraction": 0.05,
+      "gradient_clip": 1.0,
+      "seed": 42,
+      "norm_order": "pre",
+      "position_kind": "sinusoidal",
+      "pooling": "meanmax",
+      "positive_weight": 1.0,
+      "min_freq": 2
+    },
+    "validation": {
+      "accuracy": 0.8922305764411027,
+      "precision": 0.8648648648648649,
+      "recall": 0.8020050125313283,
+      "f1": 0.8322496749024707,
+      "macro_f1": 0.8764325297589277,
+      "confusion_matrix": [
+        [
+          748,
+          50
+        ],
+        [
+          79,
+          320
+        ]
+      ],
+      "loss": 0.281857430934906
+    },
+    "best_epoch": 3,
+    "epochs": 7,
+    "parameter_count": 1096578,
+    "initial_hash": "c670cf025f2f949eb91d3cdb3b53a6292ce7c2919fefbef6a6633d871635cc06",
+    "fingerprint": "f5e2ecdea80ffc9cdb34cccbf6bb2d1dac50a8afc236702ea28c2bed973ccb0a",
+    "seconds": 7.061787300001015,
+    "test_evaluated": false,
+    "folder": "D:\\CodexTaskCache\\lab3-search-20261217\\screen\\S03"
+  },
+  {
+    "candidate": "S09",
+    "config": {
+      "width": 128,
+      "heads": 4,
+      "ff_width": 256,
+      "layers": 4,
+      "dropout": 0.2,
+      "positional": true,
+      "position_scale": 0.1,
+      "residual": true,
+      "normalization": true,
+      "optimizer": "AdamW",
+      "weight_decay": 0.01,
+      "learning_rate": 0.0003,
+      "label_smoothing": 0.05,
+      "batch_size": 128,
+      "max_len": 40,
+      "max_epochs": 25,
+      "patience": 4,
+      "warmup_fraction": 0.05,
+      "gradient_clip": 1.0,
+      "seed": 42,
+      "norm_order": "pre",
+      "position_kind": "sinusoidal",
+      "pooling": "meanmax",
+      "positive_weight": 1.0,
+      "min_freq": 1
+    },
+    "validation": {
+      "accuracy": 0.8913951545530493,
+      "precision": 0.8684931506849315,
+      "recall": 0.7944862155388471,
+      "f1": 0.8298429319371727,
+      "macro_f1": 0.8750441653550894,
+      "confusion_matrix": [
+        [
+          750,
+          48
+        ],
+        [
+          82,
+          317
+        ]
+      ],
+      "loss": 0.29508307576179504
+    },
+    "best_epoch": 5,
+    "epochs": 9,
+    "parameter_count": 1500034,
+    "initial_hash": "92a04513c8616b05c5d71b1c1122767fc851907456beff722ea88b6f33ac9bd5",
+    "fingerprint": "9a3df45eb39052d9c3c684e3b54e5831e05c550e5a3d93bfbbf6cd2a014315e2",
+    "seconds": 9.252178200003982,
+    "test_evaluated": false,
+    "folder": "D:\\CodexTaskCache\\lab3-search-20261217\\screen\\S09"
+  },
+  {
+    "candidate": "S05",
+    "config": {
+      "width": 128,
+      "heads": 4,
+      "ff_width": 256,
+      "layers": 4,
+      "dropout": 0.1,
+      "positional": true,
+      "position_scale": 1.0,
+      "residual": true,
+      "normalization": true,
+      "optimizer": "AdamW",
+      "weight_decay": 0.01,
+      "learning_rate": 0.0003,
+      "label_smoothing": 0.05,
+      "batch_size": 128,
+      "max_len": 40,
+      "max_epochs": 25,
+      "patience": 4,
+      "warmup_fraction": 0.05,
+      "gradient_clip": 1.0,
+      "seed": 42,
+      "norm_order": "pre",
+      "position_kind": "learned",
+      "pooling": "meanmax",
+      "positive_weight": 1.0,
+      "min_freq": 2
+    },
+    "validation": {
+      "accuracy": 0.8930659983291562,
+      "precision": 0.8950437317784257,
+      "recall": 0.7694235588972431,
+      "f1": 0.8274932614555256,
+      "macro_f1": 0.8750057106309105,
+      "confusion_matrix": [
+        [
+          762,
+          36
+        ],
+        [
+          92,
+          307
+        ]
+      ],
+      "loss": 0.29433414340019226
+    },
+    "best_epoch": 2,
+    "epochs": 6,
+    "parameter_count": 1101826,
+    "initial_hash": "6e0ed40c842e4f99256c54d74277c91aad4054ec14a035a1b479033bf9eceb3b",
+    "fingerprint": "f5e2ecdea80ffc9cdb34cccbf6bb2d1dac50a8afc236702ea28c2bed973ccb0a",
+    "seconds": 5.946002900003805,
+    "test_evaluated": false,
+    "folder": "D:\\CodexTaskCache\\lab3-search-20261217\\screen\\S05"
+  }
+]

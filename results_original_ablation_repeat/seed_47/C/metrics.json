@@ -1,0 +1,87 @@
+{
+  "config": {
+    "group": "C",
+    "name": "No dropout",
+    "optimizer": "AdamW",
+    "dropout": 0.0,
+    "weight_decay": 0.01,
+    "label_smoothing": 0.1,
+    "positional": true,
+    "n_heads": 4,
+    "residual": true,
+    "layernorm": true,
+    "d_model": 128,
+    "d_ff": 256,
+    "n_layers": 2,
+    "max_len": 40,
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "epochs": 20,
+    "seed": 47,
+    "gradient_clip": 1.0
+  },
+  "best_epoch": 1,
+  "validation": {
+    "accuracy": 0.8955722639933166,
+    "precision": 0.8549222797927462,
+    "recall": 0.8270676691729323,
+    "f1": 0.8407643312101911,
+    "macro_precision": 0.8849210659136357,
+    "macro_recall": 0.8784461152882206,
+    "macro_f1": 0.8815381631190794,
+    "confusion_matrix": [
+      [
+        742,
+        56
+      ],
+      [
+        69,
+        330
+      ]
+    ],
+    "classification_report": {
+      "negative": {
+        "precision": 0.9149198520345253,
+        "recall": 0.9298245614035088,
+        "f1-score": 0.9223119950279677,
+        "support": 798.0
+      },
+      "positive": {
+        "precision": 0.8549222797927462,
+        "recall": 0.8270676691729323,
+        "f1-score": 0.8407643312101911,
+        "support": 399.0
+      },
+      "accuracy": 0.8955722639933166,
+      "macro avg": {
+        "precision": 0.8849210659136357,
+        "recall": 0.8784461152882206,
+        "f1-score": 0.8815381631190794,
+        "support": 1197.0
+      },
+      "weighted avg": {
+        "precision": 0.8949206612872657,
+        "recall": 0.8955722639933166,
+        "f1-score": 0.8951294404220421,
+        "support": 1197.0
+      }
+    },
+    "loss": 0.3067511715486633
+  },
+  "epochs_completed": 20,
+  "parameter_count": 798338,
+  "initial_common_parameter_sha256": "0eea98e0204fd87a08ef93600cc1cba27e784ab4347f33f48d1f0b2d13f7a85d",
+  "data_fingerprint": "04b7c5e6f575b2df7f6dfbd0c16eba3ff798fa93e278656958c364bf8cd18bb9",
+  "training_seconds": 8.977944799999932,
+  "peak_gpu_allocated_mb": 147.02734375,
+  "test_evaluated": false,
+  "model_class": "SentimentTransformer",
+  "initialization_info": null,
+  "training_class_weights": null,
+  "gradient_tracking": "Not recorded during training",
+  "loss_definitions": {
+    "train_loss": "Cross-entropy with configured label_smoothing and class weights; train mode",
+    "train_unsmoothed_loss": "Ordinary cross-entropy on the same train-mode logits",
+    "validation_loss": "Ordinary cross-entropy, label_smoothing=0; eval mode"
+  }
+}

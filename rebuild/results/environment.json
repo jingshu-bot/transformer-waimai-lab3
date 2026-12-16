@@ -1,0 +1,10 @@
+{
+  "torch": "2.7.1+cu126",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "source_hashes": {
+    "model.py": "0351ff3a2b71cb08f51fadcf81a2378107788dc918a2a4d5d6bc37f6d3f4d7ca",
+    "data.py": "dacf60a2b77dc8a8a0374d9cacb36c71cfe8f8f616b5315b57f2dcd73374cf58",
+    "train.py": "1a04d034d2cb03b9946b5084e853c10c882040214b4c5ce3787c8cce210e7cec"
+  }
+}

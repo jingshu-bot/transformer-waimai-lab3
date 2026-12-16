@@ -5,5 +5,7 @@ __pycache__/
 .pptbuild/
 .codex-finalizer/
 *.zip
+!outputs/流程图源文件.zip
 *.log
+~$*
 

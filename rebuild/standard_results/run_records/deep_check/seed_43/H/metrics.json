@@ -1,0 +1,49 @@
+{
+  "config": {
+    "width": 128,
+    "heads": 4,
+    "ff_width": 512,
+    "layers": 6,
+    "dropout": 0.1,
+    "positional": true,
+    "residual": true,
+    "normalization": false,
+    "learning_rate": 0.0005,
+    "optimizer": "Adam",
+    "weight_decay": 0.0,
+    "label_smoothing": 0.1,
+    "batch_size": 128,
+    "max_len": 40,
+    "max_epochs": 30,
+    "patience": 5,
+    "seed": 43
+  },
+  "validation": {
+    "accuracy": 0.6140350877192983,
+    "precision": 0.4218362282878412,
+    "recall": 0.42606516290726815,
+    "f1": 0.4239401496259352,
+    "macro_f1": 0.5668695723004048,
+    "confusion_matrix": [
+      [
+        565,
+        233
+      ],
+      [
+        229,
+        170
+      ]
+    ],
+    "loss": 2.807621955871582
+  },
+  "best_epoch": 1,
+  "epochs": 6,
+  "updates": 450,
+  "parameter_count": 1720066,
+  "shared_initial_hash": "c8565a12e05e75989e16046dad2baf25d09d735045ffe27c300d49ebeebc2d0b",
+  "initial_embedding_rms": 1.0001108646392822,
+  "fingerprint": "f5e2ecdea80ffc9cdb34cccbf6bb2d1dac50a8afc236702ea28c2bed973ccb0a",
+  "seconds": 6.8341960000034305,
+  "test_evaluated": false,
+  "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\deep_check\\seed_43\\H"
+}

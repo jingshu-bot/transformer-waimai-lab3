@@ -1,0 +1,57 @@
+{
+  "config": {
+    "width": 128,
+    "heads": 4,
+    "ff_width": 256,
+    "layers": 2,
+    "dropout": 0.2,
+    "positional": true,
+    "position_scale": 0.1,
+    "residual": true,
+    "normalization": true,
+    "optimizer": "AdamW",
+    "weight_decay": 0.01,
+    "learning_rate": 0.001,
+    "label_smoothing": 0.1,
+    "batch_size": 128,
+    "max_len": 40,
+    "max_epochs": 25,
+    "patience": 4,
+    "warmup_fraction": 0.05,
+    "gradient_clip": 1.0,
+    "seed": 42,
+    "norm_order": "post",
+    "position_kind": "sinusoidal",
+    "pooling": "mean",
+    "positive_weight": 1.0,
+    "min_freq": 2,
+    "rdrop_alpha": 0.0,
+    "ema_decay": 0.99
+  },
+  "validation": {
+    "accuracy": 0.8989139515455304,
+    "precision": 0.8696808510638298,
+    "recall": 0.8195488721804511,
+    "f1": 0.8438709677419355,
+    "macro_f1": 0.8845667377313754,
+    "confusion_matrix": [
+      [
+        749,
+        49
+      ],
+      [
+        72,
+        327
+      ]
+    ],
+    "loss": 0.26073628664016724
+  },
+  "best_epoch": 2,
+  "epochs": 6,
+  "parameter_count": 798466,
+  "initial_hash": "aab4db494418f9657a6307aa64908022786ff6d348dc6478446bcacf32c58558",
+  "fingerprint": "f5e2ecdea80ffc9cdb34cccbf6bb2d1dac50a8afc236702ea28c2bed973ccb0a",
+  "seconds": 5.161298699997133,
+  "test_evaluated": false,
+  "folder": "D:\\CodexTaskCache\\lab3-search-20261217\\consistency\\T02\\seed_42"
+}

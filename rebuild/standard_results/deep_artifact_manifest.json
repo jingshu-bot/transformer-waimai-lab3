@@ -1,0 +1,66 @@
+{
+  "runs": [
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\depth\\layers_6\\seed_42",
+      "checkpoint_sha256": "27740b7661a362e1b07e741bd10fa4752f537dc39d17b687bf41ef33fa405210"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\deep_check\\seed_42\\E",
+      "checkpoint_sha256": "d3a37d463c153ea1d48dcc453fe9d7a7f0fde723a95addad4008c8d266acb479"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\deep_check\\seed_42\\F",
+      "checkpoint_sha256": "4921a389d778e0bc9070ac0fbe72794867da61389901d617d38aa40e5fb88897"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\deep_check\\seed_42\\G",
+      "checkpoint_sha256": "2990f9d0279fa18b88c1188d87e42bcea90ac39917349c0e92890c2f71763dd7"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\deep_check\\seed_42\\H",
+      "checkpoint_sha256": "e69a6faa6fb51a4e9599633a6ec148f8add9dd5f18c9cad0de9cf10acac7b7ef"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\depth\\layers_6\\seed_43",
+      "checkpoint_sha256": "7d7bbd89a0825a6d6b07f4f00fe2346db086feffb3460bd38ea8e42695a5734d"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\deep_check\\seed_43\\E",
+      "checkpoint_sha256": "170c5b53883544a6224fc4f35542acbbd47f475673348d1d6b098bb8c0873942"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\deep_check\\seed_43\\F",
+      "checkpoint_sha256": "2ed1159ebfc04bb90713435c8984051e0be460c3295ab969227c10b8b7a8bc20"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\deep_check\\seed_43\\G",
+      "checkpoint_sha256": "3ebb1152af38f35444024ed207ce2c4479f4344d510fed8c9db3ca880a395de7"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\deep_check\\seed_43\\H",
+      "checkpoint_sha256": "fe67a4e259418d7af12ce35d3c96649e53428547b46ea1566d1970c4b9ec5b9d"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\depth\\layers_6\\seed_44",
+      "checkpoint_sha256": "765cb73607144168346bc3fa5fe697c238c6dd97a519f95a46647dade54e542e"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\deep_check\\seed_44\\E",
+      "checkpoint_sha256": "2db6ccb1393ea954e14b08d65573f39c66fd36779b2a3874bc725c6f417b2fa1"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\deep_check\\seed_44\\F",
+      "checkpoint_sha256": "a74dea7c76eb59a65f3a54747b87c937751ae3eae35f51e22299e6e45c0aa0ef"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\deep_check\\seed_44\\G",
+      "checkpoint_sha256": "fae3e63d9a72a2d0719c5f00bdf0274e9d54356ea9a6dd9a03d7f5acb0694049"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\deep_check\\seed_44\\H",
+      "checkpoint_sha256": "b1efd8d74e39ef195f66073a515969ec3b014b915922d63f37d253096d9006a6"
+    }
+  ],
+  "local_evidence": "run_records",
+  "checkpoint_root": "D:\\CodexTaskCache\\lab3-standard-20261217"
+}

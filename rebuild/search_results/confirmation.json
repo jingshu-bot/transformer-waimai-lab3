@@ -1,0 +1,357 @@
+{
+  "results": [
+    {
+      "candidate": "S06",
+      "config": {
+        "width": 64,
+        "heads": 4,
+        "ff_width": 128,
+        "layers": 2,
+        "dropout": 0.2,
+        "positional": true,
+        "position_scale": 0.1,
+        "residual": true,
+        "normalization": true,
+        "optimizer": "AdamW",
+        "weight_decay": 0.01,
+        "learning_rate": 0.0003,
+        "label_smoothing": 0.05,
+        "batch_size": 128,
+        "max_len": 40,
+        "max_epochs": 25,
+        "patience": 4,
+        "warmup_fraction": 0.05,
+        "gradient_clip": 1.0,
+        "seed": 42,
+        "norm_order": "pre",
+        "position_kind": "sinusoidal",
+        "pooling": "meanmax",
+        "positive_weight": 1.0,
+        "min_freq": 2
+      },
+      "validation": {
+        "accuracy": 0.8989139515455304,
+        "precision": 0.8638743455497382,
+        "recall": 0.8270676691729323,
+        "f1": 0.8450704225352113,
+        "macro_f1": 0.8850274617325777,
+        "confusion_matrix": [
+          [
+            746,
+            52
+          ],
+          [
+            69,
+            330
+          ]
+        ],
+        "loss": 0.27835097908973694
+      },
+      "best_epoch": 5,
+      "epochs": 9,
+      "parameter_count": 342082,
+      "initial_hash": "a18cb8f67880a02890f30ea8032b5dc3271caeefaebff8bf8293fd5164888840",
+      "fingerprint": "f5e2ecdea80ffc9cdb34cccbf6bb2d1dac50a8afc236702ea28c2bed973ccb0a",
+      "seconds": 5.347839099995326,
+      "test_evaluated": false,
+      "folder": "D:\\CodexTaskCache\\lab3-search-20261217\\screen\\S06"
+    },
+    {
+      "candidate": "S06",
+      "config": {
+        "width": 64,
+        "heads": 4,
+        "ff_width": 128,
+        "layers": 2,
+        "dropout": 0.2,
+        "positional": true,
+        "position_scale": 0.1,
+        "residual": true,
+        "normalization": true,
+        "optimizer": "AdamW",
+        "weight_decay": 0.01,
+        "learning_rate": 0.0003,
+        "label_smoothing": 0.05,
+        "batch_size": 128,
+        "max_len": 40,
+        "max_epochs": 25,
+        "patience": 4,
+        "warmup_fraction": 0.05,
+        "gradient_clip": 1.0,
+        "seed": 43,
+        "norm_order": "pre",
+        "position_kind": "sinusoidal",
+        "pooling": "meanmax",
+        "positive_weight": 1.0,
+        "min_freq": 2
+      },
+      "validation": {
+        "accuracy": 0.8939014202172096,
+        "precision": 0.8675675675675676,
+        "recall": 0.8045112781954887,
+        "f1": 0.834850455136541,
+        "macro_f1": 0.8783483044913474,
+        "confusion_matrix": [
+          [
+            749,
+            49
+          ],
+          [
+            78,
+            321
+          ]
+        ],
+        "loss": 0.2967134714126587
+      },
+      "best_epoch": 7,
+      "epochs": 11,
+      "parameter_count": 342082,
+      "initial_hash": "21da00278242aa63d373ed8708757fa1fccee9154050ca6a9ccb8e0f420b2e7b",
+      "fingerprint": "f5e2ecdea80ffc9cdb34cccbf6bb2d1dac50a8afc236702ea28c2bed973ccb0a",
+      "seconds": 7.433248999994248,
+      "test_evaluated": false,
+      "folder": "D:\\CodexTaskCache\\lab3-search-20261217\\confirm\\S06\\seed_43"
+    },
+    {
+      "candidate": "S06",
+      "config": {
+        "width": 64,
+        "heads": 4,
+        "ff_width": 128,
+        "layers": 2,
+        "dropout": 0.2,
+        "positional": true,
+        "position_scale": 0.1,
+        "residual": true,
+        "normalization": true,
+        "optimizer": "AdamW",
+        "weight_decay": 0.01,
+        "learning_rate": 0.0003,
+        "label_smoothing": 0.05,
+        "batch_size": 128,
+        "max_len": 40,
+        "max_epochs": 25,
+        "patience": 4,
+        "warmup_fraction": 0.05,
+        "gradient_clip": 1.0,
+        "seed": 44,
+        "norm_order": "pre",
+        "position_kind": "sinusoidal",
+        "pooling": "meanmax",
+        "positive_weight": 1.0,
+        "min_freq": 2
+      },
+      "validation": {
+        "accuracy": 0.898078529657477,
+        "precision": 0.8733153638814016,
+        "recall": 0.8120300751879699,
+        "f1": 0.8415584415584415,
+        "macro_f1": 0.883217644424541,
+        "confusion_matrix": [
+          [
+            751,
+            47
+          ],
+          [
+            75,
+            324
+          ]
+        ],
+        "loss": 0.2663121521472931
+      },
+      "best_epoch": 4,
+      "epochs": 8,
+      "parameter_count": 342082,
+      "initial_hash": "48a2118da921887e2ec5a15c7fceac188d4fcd1979c2b69d1dacdb138b509a08",
+      "fingerprint": "f5e2ecdea80ffc9cdb34cccbf6bb2d1dac50a8afc236702ea28c2bed973ccb0a",
+      "seconds": 4.911584599998605,
+      "test_evaluated": false,
+      "folder": "D:\\CodexTaskCache\\lab3-search-20261217\\confirm\\S06\\seed_44"
+    },
+    {
+      "candidate": "S11",
+      "config": {
+        "width": 128,
+        "heads": 4,
+        "ff_width": 256,
+        "layers": 4,
+        "dropout": 0.1,
+        "positional": true,
+        "position_scale": 1.0,
+        "residual": true,
+        "normalization": true,
+        "optimizer": "AdamW",
+        "weight_decay": 0.01,
+        "learning_rate": 0.0003,
+        "label_smoothing": 0.05,
+        "batch_size": 128,
+        "max_len": 40,
+        "max_epochs": 25,
+        "patience": 4,
+        "warmup_fraction": 0.05,
+        "gradient_clip": 1.0,
+        "seed": 42,
+        "norm_order": "post",
+        "position_kind": "learned",
+        "pooling": "meanmax",
+        "positive_weight": 1.0,
+        "min_freq": 2
+      },
+      "validation": {
+        "accuracy": 0.9005847953216374,
+        "precision": 0.9093567251461988,
+        "recall": 0.7794486215538847,
+        "f1": 0.8394062078272605,
+        "macro_f1": 0.8837079435990507,
+        "confusion_matrix": [
+          [
+            767,
+            31
+          ],
+          [
+            88,
+            311
+          ]
+        ],
+        "loss": 0.2683752775192261
+      },
+      "best_epoch": 2,
+      "epochs": 6,
+      "parameter_count": 1101570,
+      "initial_hash": "6e0ed40c842e4f99256c54d74277c91aad4054ec14a035a1b479033bf9eceb3b",
+      "fingerprint": "f5e2ecdea80ffc9cdb34cccbf6bb2d1dac50a8afc236702ea28c2bed973ccb0a",
+      "seconds": 6.635407499998109,
+      "test_evaluated": false,
+      "folder": "D:\\CodexTaskCache\\lab3-search-20261217\\screen\\S11"
+    },
+    {
+      "candidate": "S11",
+      "config": {
+        "width": 128,
+        "heads": 4,
+        "ff_width": 256,
+        "layers": 4,
+        "dropout": 0.1,
+        "positional": true,
+        "position_scale": 1.0,
+        "residual": true,
+        "normalization": true,
+        "optimizer": "AdamW",
+        "weight_decay": 0.01,
+        "learning_rate": 0.0003,
+        "label_smoothing": 0.05,
+        "batch_size": 128,
+        "max_len": 40,
+        "max_epochs": 25,
+        "patience": 4,
+        "warmup_fraction": 0.05,
+        "gradient_clip": 1.0,
+        "seed": 43,
+        "norm_order": "post",
+        "position_kind": "learned",
+        "pooling": "meanmax",
+        "positive_weight": 1.0,
+        "min_freq": 2
+      },
+      "validation": {
+        "accuracy": 0.8913951545530493,
+        "precision": 0.8567639257294429,
+        "recall": 0.8095238095238095,
+        "f1": 0.8324742268041238,
+        "macro_f1": 0.8760640602500223,
+        "confusion_matrix": [
+          [
+            744,
+            54
+          ],
+          [
+            76,
+            323
+          ]
+        ],
+        "loss": 0.29665035009384155
+      },
+      "best_epoch": 5,
+      "epochs": 9,
+      "parameter_count": 1101570,
+      "initial_hash": "208a38ce54e7c62588c657cf2d18675b7d66f230c8999e7f6c24adaf0db5940c",
+      "fingerprint": "f5e2ecdea80ffc9cdb34cccbf6bb2d1dac50a8afc236702ea28c2bed973ccb0a",
+      "seconds": 8.98663459999807,
+      "test_evaluated": false,
+      "folder": "D:\\CodexTaskCache\\lab3-search-20261217\\confirm\\S11\\seed_43"
+    },
+    {
+      "candidate": "S11",
+      "config": {
+        "width": 128,
+        "heads": 4,
+        "ff_width": 256,
+        "layers": 4,
+        "dropout": 0.1,
+        "positional": true,
+        "position_scale": 1.0,
+        "residual": true,
+        "normalization": true,
+        "optimizer": "AdamW",
+        "weight_decay": 0.01,
+        "learning_rate": 0.0003,
+        "label_smoothing": 0.05,
+        "batch_size": 128,
+        "max_len": 40,
+        "max_epochs": 25,
+        "patience": 4,
+        "warmup_fraction": 0.05,
+        "gradient_clip": 1.0,
+        "seed": 44,
+        "norm_order": "post",
+        "position_kind": "learned",
+        "pooling": "meanmax",
+        "positive_weight": 1.0,
+        "min_freq": 2
+      },
+      "validation": {
+        "accuracy": 0.9014202172096909,
+        "precision": 0.8726790450928382,
+        "recall": 0.8245614035087719,
+        "f1": 0.8479381443298969,
+        "macro_f1": 0.887504300842328,
+        "confusion_matrix": [
+          [
+            750,
+            48
+          ],
+          [
+            70,
+            329
+          ]
+        ],
+        "loss": 0.29637274146080017
+      },
+      "best_epoch": 6,
+      "epochs": 10,
+      "parameter_count": 1101570,
+      "initial_hash": "3b7e4fa30f0f78116afa6cc40a00ca695565eb6de3300fbfc0b9c902d2efae2b",
+      "fingerprint": "f5e2ecdea80ffc9cdb34cccbf6bb2d1dac50a8afc236702ea28c2bed973ccb0a",
+      "seconds": 10.219367100005911,
+      "test_evaluated": false,
+      "folder": "D:\\CodexTaskCache\\lab3-search-20261217\\confirm\\S11\\seed_44"
+    }
+  ],
+  "aggregate": [
+    {
+      "candidate": "S06",
+      "macro_f1_mean": 0.8821978035494887,
+      "macro_f1_std": 0.003454394580978054,
+      "accuracy_mean": 0.8969646338067391,
+      "loss_mean": 0.28045886754989624
+    },
+    {
+      "candidate": "S11",
+      "macro_f1_mean": 0.8824254348971335,
+      "macro_f1_std": 0.005826954404346215,
+      "accuracy_mean": 0.8978000556947925,
+      "loss_mean": 0.28713278969128925
+    }
+  ],
+  "selected": "S11"
+}

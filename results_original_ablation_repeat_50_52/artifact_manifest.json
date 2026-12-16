@@ -1,0 +1,437 @@
+{
+  "checkpoints": [
+    {
+      "group": "A",
+      "seed": 42,
+      "checkpoint": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_final_ls01\\seed_42\\A\\best.pt",
+      "sha256": "a0301d0a7663b12ef040bf5d6f80b1c7014e00e3229c3ec8636159603115aa47"
+    },
+    {
+      "group": "B",
+      "seed": 42,
+      "checkpoint": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_final_ls01\\seed_42\\B\\best.pt",
+      "sha256": "5fe58438dcc9aac593aa7a559d9a9c4e71eaf824bfcf98725d4d0c9d6dba304c"
+    },
+    {
+      "group": "C",
+      "seed": 42,
+      "checkpoint": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_final_ls01\\seed_42\\C\\best.pt",
+      "sha256": "490d55789b2c83c299cdd475b6f16c89c00a04c374dcee481527a8f4bcac2455"
+    },
+    {
+      "group": "D",
+      "seed": 42,
+      "checkpoint": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_final_ls01\\seed_42\\D\\best.pt",
+      "sha256": "c2e964fcb8958ace9cffe340723cab2bb1fd4883415ebeb6a79f4e221cad6ea3"
+    },
+    {
+      "group": "E",
+      "seed": 42,
+      "checkpoint": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_final_ls01\\seed_42\\E\\best.pt",
+      "sha256": "836ea8d2312c02478b7a15f821e248ec036391e72badf6606743e1b8d50c6ce5"
+    },
+    {
+      "group": "F",
+      "seed": 42,
+      "checkpoint": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_final_ls01\\seed_42\\F\\best.pt",
+      "sha256": "203da3a52aab1d18fc8400e0d9be86f564c032d8e6fc1e55fbf46b5f96dfadda"
+    },
+    {
+      "group": "G",
+      "seed": 42,
+      "checkpoint": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_final_ls01\\seed_42\\G\\best.pt",
+      "sha256": "a3e8cc3fc832713c1e5d5077f10e325e16f64e3829b3cf482eba7b6203f87019"
+    },
+    {
+      "group": "H",
+      "seed": 42,
+      "checkpoint": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_final_ls01\\seed_42\\H\\best.pt",
+      "sha256": "5e1c5412bc58e1afca0a8ae991c118c24f0e5f5689470083706a1c330296ed8e"
+    },
+    {
+      "group": "A",
+      "seed": 43,
+      "checkpoint": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_final_ls01\\seed_43\\A\\best.pt",
+      "sha256": "0c1e02afe132f97008f6888c70bdff415ae7fae7e72f26e6deb677184edab60f"
+    },
+    {
+      "group": "B",
+      "seed": 43,
+      "checkpoint": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_final_ls01\\seed_43\\B\\best.pt",
+      "sha256": "efeda4508d9759c4ec3d480c9fb809ad22a1b9ebb03ff36adafa8516ce3431ea"
+    },
+    {
+      "group": "C",
+      "seed": 43,
+      "checkpoint": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_final_ls01\\seed_43\\C\\best.pt",
+      "sha256": "ecf9a6cf21d4c19661aad57c767f7bdf72edf0f2329f7bc0df8066aa7b6f31bd"
+    },
+    {
+      "group": "D",
+      "seed": 43,
+      "checkpoint": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_final_ls01\\seed_43\\D\\best.pt",
+      "sha256": "5f1d0564b1c0d2c903feb3e3fc43609340dca6e24b6350022f579a209cbfe62a"
+    },
+    {
+      "group": "E",
+      "seed": 43,
+      "checkpoint": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_final_ls01\\seed_43\\E\\best.pt",
+      "sha256": "c85d0b7bb230edc93c2f71d672780a6e4f93ea8652f395f96a92512152eda314"
+    },
+    {
+      "group": "F",
+      "seed": 43,
+      "checkpoint": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_final_ls01\\seed_43\\F\\best.pt",
+      "sha256": "879739dafcefac732dbfe7db08a89991589a24a8a1f959f4873c34592b521450"
+    },
+    {
+      "group": "G",
+      "seed": 43,
+      "checkpoint": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_final_ls01\\seed_43\\G\\best.pt",
+      "sha256": "63e3d0f06d3adfea3bfe7e9e1303cddc6adb2ac04f2d6f36bffc5421bafc1232"
+    },
+    {
+      "group": "H",
+      "seed": 43,
+      "checkpoint": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_final_ls01\\seed_43\\H\\best.pt",
+      "sha256": "368ae3fb77d6c76140daab3014b683b1beae2913cd9bf3140c94b7ff0918bee3"
+    },
+    {
+      "group": "A",
+      "seed": 44,
+      "checkpoint": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_final_ls01\\seed_44\\A\\best.pt",
+      "sha256": "dfb104bd4d97adea3e328841dca657c78cbda04a55f15ea23a7bb8faad5b4b07"
+    },
+    {
+      "group": "B",
+      "seed": 44,
+      "checkpoint": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_final_ls01\\seed_44\\B\\best.pt",
+      "sha256": "8ad04c1475a8288749159c29798d2cfb6635827e35ae9b6ed8d9109023437a6b"
+    },
+    {
+      "group": "C",
+      "seed": 44,
+      "checkpoint": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_final_ls01\\seed_44\\C\\best.pt",
+      "sha256": "1cfc938df972330c4f62c74c8f3142079e8e8ac09d81307849939ae381de20c2"
+    },
+    {
+      "group": "D",
+      "seed": 44,
+      "checkpoint": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_final_ls01\\seed_44\\D\\best.pt",
+      "sha256": "44a4d76ff7a85069f7dae34309a6e7158264359905bce45624d4d416ce06eb5b"
+    },
+    {
+      "group": "E",
+      "seed": 44,
+      "checkpoint": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_final_ls01\\seed_44\\E\\best.pt",
+      "sha256": "98ec7c8be3f326700f4e27efa2450bb653ba0cacb75c60c8fdf4129ef7134382"
+    },
+    {
+      "group": "F",
+      "seed": 44,
+      "checkpoint": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_final_ls01\\seed_44\\F\\best.pt",
+      "sha256": "f402efe9848706b47c3cfe172e8a49c45626203d8d0f682912979c00f82f0e3b"
+    },
+    {
+      "group": "G",
+      "seed": 44,
+      "checkpoint": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_final_ls01\\seed_44\\G\\best.pt",
+      "sha256": "504e929db8237a4e03300b45710bb3b167969e654f8edeaa6d0c19bb00f3c32a"
+    },
+    {
+      "group": "H",
+      "seed": 44,
+      "checkpoint": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\results_final_ls01\\seed_44\\H\\best.pt",
+      "sha256": "89886c9113a93ec65f3f3f79d342642d3aa59b7f767a33f96baf14f2b0ef4efe"
+    },
+    {
+      "group": "A",
+      "seed": 47,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-20261217\\seed_47\\A\\best.pt",
+      "sha256": "a8821635cd37b8839fa0d94be5c8447a1fce62c9f426fe72ba33221b90985f19"
+    },
+    {
+      "group": "B",
+      "seed": 47,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-20261217\\seed_47\\B\\best.pt",
+      "sha256": "71565359388d1396e17cc0915dd2afa09564641d8f154c7d4ae2846fe4e425cf"
+    },
+    {
+      "group": "C",
+      "seed": 47,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-20261217\\seed_47\\C\\best.pt",
+      "sha256": "9cf0c650f4bf072fbf249dde45f3a03e0a2429f75e8385086af6be15a6980857"
+    },
+    {
+      "group": "D",
+      "seed": 47,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-20261217\\seed_47\\D\\best.pt",
+      "sha256": "aec5708bc27090099e7f5675a1c7e26df55e4ebce0957d0e473e30855f112511"
+    },
+    {
+      "group": "E",
+      "seed": 47,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-20261217\\seed_47\\E\\best.pt",
+      "sha256": "4faabc5cdad013041816d5e854a3e10bd75998a30141622c1283517031e9336d"
+    },
+    {
+      "group": "F",
+      "seed": 47,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-20261217\\seed_47\\F\\best.pt",
+      "sha256": "727dc00f4dcbf708110c3ea6f369b8c969452976ca98b11c3f15d2c0ff8551c8"
+    },
+    {
+      "group": "G",
+      "seed": 47,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-20261217\\seed_47\\G\\best.pt",
+      "sha256": "3011a15ba0d604002875b3911ee33a0d35b13fff75e0d8f8c2510e449bf0330e"
+    },
+    {
+      "group": "H",
+      "seed": 47,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-20261217\\seed_47\\H\\best.pt",
+      "sha256": "c2d175ae08b3d166adf84f5b208710249a511ee38bce0b220e6ddf069ecb6d65"
+    },
+    {
+      "group": "A",
+      "seed": 48,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-20261217\\seed_48\\A\\best.pt",
+      "sha256": "f582c0fb0e107fa36cae1c4bdf702d1b4ead1aa56edf70a41fb70e99818d557c"
+    },
+    {
+      "group": "B",
+      "seed": 48,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-20261217\\seed_48\\B\\best.pt",
+      "sha256": "df23af966fa5812d357195c337becf20fa0e6d6f92cbbb3ee3fe1ff09d767397"
+    },
+    {
+      "group": "C",
+      "seed": 48,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-20261217\\seed_48\\C\\best.pt",
+      "sha256": "ec0968bcc91263c740b81b0236ecfbb9291b71f177c5e60c6c1d6ab7d89c3510"
+    },
+    {
+      "group": "D",
+      "seed": 48,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-20261217\\seed_48\\D\\best.pt",
+      "sha256": "e7097d633593b213555fa1c06777afe36c4aee2649d175ba2370a1b9bfe94c70"
+    },
+    {
+      "group": "E",
+      "seed": 48,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-20261217\\seed_48\\E\\best.pt",
+      "sha256": "d359c1724842db350d2c3bc16df177a472cb39712550e3faf0ce0568f3a897a3"
+    },
+    {
+      "group": "F",
+      "seed": 48,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-20261217\\seed_48\\F\\best.pt",
+      "sha256": "431f2398f6443744b097a2937adcf1b9418e56125ae7fc81340c3f8749f98181"
+    },
+    {
+      "group": "G",
+      "seed": 48,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-20261217\\seed_48\\G\\best.pt",
+      "sha256": "7e6fd375a7e0357ab5953414dce73f479d9c883a6ff3726ca86f89a145d5493a"
+    },
+    {
+      "group": "H",
+      "seed": 48,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-20261217\\seed_48\\H\\best.pt",
+      "sha256": "c1147d015b26a8bb688d6bc6f2429cee93e00ff14ddcf0246d6239358721f6f1"
+    },
+    {
+      "group": "A",
+      "seed": 49,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-20261217\\seed_49\\A\\best.pt",
+      "sha256": "93ec11e99e9bd7d0556a7d01e07ea47fb38c453c8f8825c1379917d19b6c42a0"
+    },
+    {
+      "group": "B",
+      "seed": 49,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-20261217\\seed_49\\B\\best.pt",
+      "sha256": "998c576ce835a6fe6adba27055864248018a20e18292c03057c8ade3a8e2ee93"
+    },
+    {
+      "group": "C",
+      "seed": 49,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-20261217\\seed_49\\C\\best.pt",
+      "sha256": "60aeabf5cb8c0c29640e40b541cc4bf35675da4a3789dad1c8b134edc2e49962"
+    },
+    {
+      "group": "D",
+      "seed": 49,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-20261217\\seed_49\\D\\best.pt",
+      "sha256": "65746798712e4a4b151ce7906ce504cf6601b762177954cef84ff0f1e90a9cac"
+    },
+    {
+      "group": "E",
+      "seed": 49,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-20261217\\seed_49\\E\\best.pt",
+      "sha256": "7b6f16e32939dd606d34ebc4f17dd57ff27948515f3ebc464890aa3a265bb4f9"
+    },
+    {
+      "group": "F",
+      "seed": 49,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-20261217\\seed_49\\F\\best.pt",
+      "sha256": "88aaad68ff316797207c5374a6272344d9699c9655c93d27c79666ee241d4f5c"
+    },
+    {
+      "group": "G",
+      "seed": 49,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-20261217\\seed_49\\G\\best.pt",
+      "sha256": "d0555559580fb68beefcaeac244b6a69e9c06956466bd8f9d27ef19397ec3d3f"
+    },
+    {
+      "group": "H",
+      "seed": 49,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-20261217\\seed_49\\H\\best.pt",
+      "sha256": "0a47f96ae8fb659b55e6660c7be20e8a699f0dcf9556962a4a7eef25fb8e9aa0"
+    },
+    {
+      "group": "A",
+      "seed": 50,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-50-52\\seed_50\\A\\best.pt",
+      "sha256": "f3f4a1163b01ddb9988f801c41099e113887aad71bf61451cc11dd19ea5f554d"
+    },
+    {
+      "group": "B",
+      "seed": 50,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-50-52\\seed_50\\B\\best.pt",
+      "sha256": "d4621f69fa1c85c42f75081c62b15a9078fb13ad25e9317717fdb18853a4f3ba"
+    },
+    {
+      "group": "C",
+      "seed": 50,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-50-52\\seed_50\\C\\best.pt",
+      "sha256": "59f3b637b9044079a8b5b293fba0ebd35cc675f36c74f1bb9d3176e0cc348e59"
+    },
+    {
+      "group": "D",
+      "seed": 50,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-50-52\\seed_50\\D\\best.pt",
+      "sha256": "f4ad046d4799e11bce0100a1a98b13dca272c4966aa353ce676fdc2c5447a33a"
+    },
+    {
+      "group": "E",
+      "seed": 50,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-50-52\\seed_50\\E\\best.pt",
+      "sha256": "c94050c0c20c23b2251a38acfea8e383b2315c892dcf7b3af5756675f0d57297"
+    },
+    {
+      "group": "F",
+      "seed": 50,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-50-52\\seed_50\\F\\best.pt",
+      "sha256": "ea5e58c5be22b057837713a03cb906cb94171fb819f88a2523f3d0fc1bdbb87f"
+    },
+    {
+      "group": "G",
+      "seed": 50,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-50-52\\seed_50\\G\\best.pt",
+      "sha256": "00d8260f0c2f33b57385981fedf3a73cfbcd9dab25f35ce4919e3c4ff9638c52"
+    },
+    {
+      "group": "H",
+      "seed": 50,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-50-52\\seed_50\\H\\best.pt",
+      "sha256": "68f483c743a03d3555963af19909f9a4d975d1f5a8a012565754339dd39f08c7"
+    },
+    {
+      "group": "A",
+      "seed": 51,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-50-52\\seed_51\\A\\best.pt",
+      "sha256": "2b550ef8e2aa9e42272152750f178002126923b83ede21e41da78cf96b54594b"
+    },
+    {
+      "group": "B",
+      "seed": 51,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-50-52\\seed_51\\B\\best.pt",
+      "sha256": "9013933479ff675f7b838d3868014ea3036c72aca3503d137102e6e56c6bf520"
+    },
+    {
+      "group": "C",
+      "seed": 51,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-50-52\\seed_51\\C\\best.pt",
+      "sha256": "88c78d0d0723e27a73aba66400e580745d71f4aff1bd5ec06ae3f0bd5f0bbdbf"
+    },
+    {
+      "group": "D",
+      "seed": 51,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-50-52\\seed_51\\D\\best.pt",
+      "sha256": "1aa1ae9e6b2340cee41adfa22c568b38c1a70281d45c8ddc85d94d724e6f7dba"
+    },
+    {
+      "group": "E",
+      "seed": 51,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-50-52\\seed_51\\E\\best.pt",
+      "sha256": "15270d47c0fbdac9211e912bf1429e4a42728874b647a4807024f26d6d48c47a"
+    },
+    {
+      "group": "F",
+      "seed": 51,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-50-52\\seed_51\\F\\best.pt",
+      "sha256": "0ed4782df83c06c9f1c3a84ad52e59ceac9de9d96cacd1bc975de7dd087c4092"
+    },
+    {
+      "group": "G",
+      "seed": 51,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-50-52\\seed_51\\G\\best.pt",
+      "sha256": "3815e537bc7560cd3f007a390ad311999c68edbbd35abc97c58c49601aa624cd"
+    },
+    {
+      "group": "H",
+      "seed": 51,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-50-52\\seed_51\\H\\best.pt",
+      "sha256": "50f816d6b4be0032906653e169e1751798b816bf1603ab09f89abd95be24e20b"
+    },
+    {
+      "group": "A",
+      "seed": 52,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-50-52\\seed_52\\A\\best.pt",
+      "sha256": "38e35ef25a753ea4a1399b4182f8ad9ad781c240cbfb9456d095871da96244ac"
+    },
+    {
+      "group": "B",
+      "seed": 52,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-50-52\\seed_52\\B\\best.pt",
+      "sha256": "a862739987a58e7ae3d95f03960d6842e5d1c359850c7d03b470e48a6a961df5"
+    },
+    {
+      "group": "C",
+      "seed": 52,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-50-52\\seed_52\\C\\best.pt",
+      "sha256": "307449b4058684d4671c1bc27e41e497e78a6da77bb27de5ac255904d76a35ce"
+    },
+    {
+      "group": "D",
+      "seed": 52,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-50-52\\seed_52\\D\\best.pt",
+      "sha256": "b799344a25232227afc5657296d6522035b6d5a892b8dc3ec4a212d4fbf826b0"
+    },
+    {
+      "group": "E",
+      "seed": 52,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-50-52\\seed_52\\E\\best.pt",
+      "sha256": "c2a88e833b257ef955e47cdfb8b11abcb25abdcc58cffc25db5f4c277d084c18"
+    },
+    {
+      "group": "F",
+      "seed": 52,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-50-52\\seed_52\\F\\best.pt",
+      "sha256": "38fad88722623e0bc4b6bd9581c180b4b289f5d93ce87d1e969822389ebeccfe"
+    },
+    {
+      "group": "G",
+      "seed": 52,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-50-52\\seed_52\\G\\best.pt",
+      "sha256": "4873873de6ca09430dda5bd1ff48ceff2804ccabfbf503e605c6c240a389c4af"
+    },
+    {
+      "group": "H",
+      "seed": 52,
+      "checkpoint": "D:\\CodexTaskCache\\lab3-original-repeat-50-52\\seed_52\\H\\best.pt",
+      "sha256": "f01763590db875b7349c59c8c3b6d76aa9f962e6a01ba8d7929ea4afb90c779f"
+    }
+  ],
+  "verified_runs": 72
+}

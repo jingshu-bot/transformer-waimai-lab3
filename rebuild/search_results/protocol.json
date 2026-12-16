@@ -1,0 +1,99 @@
+{
+  "candidates": {
+    "S01": {},
+    "S02": {
+      "pooling": "cls"
+    },
+    "S03": {
+      "pooling": "meanmax"
+    },
+    "S04": {
+      "position_kind": "learned",
+      "position_scale": 1.0
+    },
+    "S05": {
+      "position_kind": "learned",
+      "position_scale": 1.0,
+      "pooling": "meanmax"
+    },
+    "S06": {
+      "layers": 2,
+      "width": 64,
+      "ff_width": 128,
+      "dropout": 0.2,
+      "pooling": "meanmax"
+    },
+    "S07": {
+      "dropout": 0.2,
+      "learning_rate": 0.0001
+    },
+    "S08": {
+      "positive_weight": 1.25
+    },
+    "S09": {
+      "min_freq": 1,
+      "pooling": "meanmax",
+      "dropout": 0.2
+    },
+    "S10": {
+      "min_freq": 1,
+      "position_kind": "learned",
+      "position_scale": 1.0,
+      "dropout": 0.2
+    },
+    "S11": {
+      "norm_order": "post",
+      "position_kind": "learned",
+      "position_scale": 1.0,
+      "pooling": "meanmax"
+    },
+    "S12": {
+      "dropout": 0.2,
+      "pooling": "meanmax",
+      "learning_rate": 0.001
+    }
+  },
+  "base": {
+    "width": 128,
+    "heads": 4,
+    "ff_width": 256,
+    "layers": 4,
+    "dropout": 0.1,
+    "positional": true,
+    "position_scale": 0.1,
+    "residual": true,
+    "normalization": true,
+    "optimizer": "AdamW",
+    "weight_decay": 0.01,
+    "learning_rate": 0.0003,
+    "label_smoothing": 0.05,
+    "batch_size": 128,
+    "max_len": 40,
+    "max_epochs": 25,
+    "patience": 4,
+    "warmup_fraction": 0.05,
+    "gradient_clip": 1.0,
+    "seed": 42,
+    "norm_order": "pre",
+    "position_kind": "sinusoidal",
+    "pooling": "mean",
+    "positive_weight": 1.0,
+    "min_freq": 2
+  },
+  "screen_seed": 42,
+  "confirmation_seeds": [
+    42,
+    43,
+    44
+  ],
+  "screening_rule": "Top two full-model validation Macro-F1, tie lower CE",
+  "final_rule": "Highest three-seed mean full-model validation Macro-F1, tie lower mean CE",
+  "ablation_rule": "Choose recipe only on full-model score, never on preferred ablation ordering",
+  "aspiration_accuracy": 0.91,
+  "aspiration_macro_f1": 0.9,
+  "test_policy": "No held-out test sample reads or inference",
+  "old_test_hashes": {
+    "results_final_test/metrics.json": "629c052658533271f5bc25137fc923482dc09845c98d7b6cc2e13d0547ed9d31",
+    "results_final_test/model_lock.json": "cb4a334803f1310a4e351ca9bc7bdaa21a609d3986091eca140d73d42053e066"
+  }
+}

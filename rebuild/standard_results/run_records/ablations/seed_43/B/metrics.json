@@ -1,0 +1,49 @@
+{
+  "config": {
+    "width": 128,
+    "heads": 4,
+    "ff_width": 512,
+    "layers": 2,
+    "dropout": 0.1,
+    "positional": true,
+    "residual": true,
+    "normalization": true,
+    "learning_rate": 0.0005,
+    "optimizer": "AdamW",
+    "weight_decay": 0.01,
+    "label_smoothing": 0.1,
+    "batch_size": 128,
+    "max_len": 40,
+    "max_epochs": 30,
+    "patience": 5,
+    "seed": 43
+  },
+  "validation": {
+    "accuracy": 0.9022556390977443,
+    "precision": 0.8873626373626373,
+    "recall": 0.8095238095238095,
+    "f1": 0.8466579292267365,
+    "macro_f1": 0.8874613987028839,
+    "confusion_matrix": [
+      [
+        757,
+        41
+      ],
+      [
+        76,
+        323
+      ]
+    ],
+    "loss": 0.283282607793808
+  },
+  "best_epoch": 12,
+  "epochs": 17,
+  "updates": 1275,
+  "parameter_count": 930050,
+  "shared_initial_hash": "5aa7550e522847ceccc8f9867953d8091fb16189b8ebd33860b9ec541b45e94f",
+  "initial_embedding_rms": 1.0001108646392822,
+  "fingerprint": "f5e2ecdea80ffc9cdb34cccbf6bb2d1dac50a8afc236702ea28c2bed973ccb0a",
+  "seconds": 8.910842400000547,
+  "test_evaluated": false,
+  "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\ablations\\seed_43\\B"
+}

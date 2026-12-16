@@ -1,0 +1,66 @@
+{
+  "created_at_local": "2026-12-17T01:31:07.491255+08:00",
+  "base": {
+    "width": 128,
+    "heads": 4,
+    "ff_width": 512,
+    "layers": 2,
+    "dropout": 0.1,
+    "positional": true,
+    "residual": true,
+    "normalization": true,
+    "learning_rate": 0.0005,
+    "optimizer": "Adam",
+    "weight_decay": 0.0,
+    "label_smoothing": 0.1,
+    "batch_size": 128,
+    "max_len": 40,
+    "max_epochs": 30,
+    "patience": 5,
+    "seed": 42
+  },
+  "depths": [
+    2,
+    6
+  ],
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "ablations": {
+    "A": {},
+    "B": {
+      "optimizer": "AdamW",
+      "weight_decay": 0.01
+    },
+    "C": {
+      "dropout": 0.0
+    },
+    "D": {
+      "label_smoothing": 0.0
+    },
+    "E": {
+      "positional": false
+    },
+    "F": {
+      "heads": 1
+    },
+    "G": {
+      "residual": false
+    },
+    "H": {
+      "normalization": false
+    }
+  },
+  "reference": "https://arxiv.org/html/1706.03762v7",
+  "scope": "Classifier adaptation of original encoder, not WMT numerical reproduction",
+  "differences": "d_model128 not512; 4heads not8; 2/6 layers; CLS classification not translation; peak LR0.0005 with 150-step warmup and inverse-sqrt decay; max30 epochs with patience5",
+  "embedding_initialization": "Normal std=1/sqrt(width), then multiply by sqrt(width); position PE RMS=1/sqrt(2)",
+  "selection": "Choose depth using full-model three-seed mean validation Macro-F1, tie lower mean ordinary CE; ablations do not choose recipe",
+  "test_policy": "No test samples read or test inference",
+  "old_test_hashes": {
+    "results_final_test/metrics.json": "629c052658533271f5bc25137fc923482dc09845c98d7b6cc2e13d0547ed9d31",
+    "results_final_test/model_lock.json": "cb4a334803f1310a4e351ca9bc7bdaa21a609d3986091eca140d73d42053e066"
+  }
+}

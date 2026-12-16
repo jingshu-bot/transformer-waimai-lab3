@@ -1,0 +1,292 @@
+{
+  "runs": [
+    {
+      "relative_run": "ablation\\seed_42\\B",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\ablation\\seed_42\\B\\best.pt",
+      "checkpoint_sha256": "1e3ec982cd70b3a3579a7d6ad5351d05a644cd7a04c43c1d7dcc27710a207db5",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\ablation\\seed_42\\B"
+    },
+    {
+      "relative_run": "ablation\\seed_42\\C",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\ablation\\seed_42\\C\\best.pt",
+      "checkpoint_sha256": "8d03fdaff1ccbba674b0282f45babc097b7a89bf3f376414185d029a8df12b31",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\ablation\\seed_42\\C"
+    },
+    {
+      "relative_run": "ablation\\seed_42\\D",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\ablation\\seed_42\\D\\best.pt",
+      "checkpoint_sha256": "43ed44541b792ef4b649f4c68be89ad52c7f5e16a27672debe2433b3f218d7b9",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\ablation\\seed_42\\D"
+    },
+    {
+      "relative_run": "ablation\\seed_42\\E",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\ablation\\seed_42\\E\\best.pt",
+      "checkpoint_sha256": "478f40db1d77aa7948c55e38ece63cdf47d281f061ef073fd092018e72943ef0",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\ablation\\seed_42\\E"
+    },
+    {
+      "relative_run": "ablation\\seed_42\\F",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\ablation\\seed_42\\F\\best.pt",
+      "checkpoint_sha256": "36b12f5dcb10ea2890da5d30166fa96c98e5b4118dd2be46e9992c46507fc710",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\ablation\\seed_42\\F"
+    },
+    {
+      "relative_run": "ablation\\seed_42\\G",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\ablation\\seed_42\\G\\best.pt",
+      "checkpoint_sha256": "89336980b8839d667bbca1fa9e6d1b01b4285d96748cca6469f4e53792bcb12c",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\ablation\\seed_42\\G"
+    },
+    {
+      "relative_run": "ablation\\seed_42\\H",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\ablation\\seed_42\\H\\best.pt",
+      "checkpoint_sha256": "57016a2ba996cb58c82ff46ebb5ae580aa1aa032192840b10a21706053fa8fcb",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\ablation\\seed_42\\H"
+    },
+    {
+      "relative_run": "ablation\\seed_43\\B",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\ablation\\seed_43\\B\\best.pt",
+      "checkpoint_sha256": "6a64984918d11bca43117b7d0ef7a2d3632eb0b8c5fb9503c7173489a2a729ed",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\ablation\\seed_43\\B"
+    },
+    {
+      "relative_run": "ablation\\seed_43\\C",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\ablation\\seed_43\\C\\best.pt",
+      "checkpoint_sha256": "d29e6dd4ac57f2527aae2d810a4f72703c141a8f2bc11d20d5d3b5caf665cc86",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\ablation\\seed_43\\C"
+    },
+    {
+      "relative_run": "ablation\\seed_43\\D",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\ablation\\seed_43\\D\\best.pt",
+      "checkpoint_sha256": "5ed6b2aa6118e1db30188e3eb4470315fb0cb8655c675d8956e22feaaae31bbe",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\ablation\\seed_43\\D"
+    },
+    {
+      "relative_run": "ablation\\seed_43\\E",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\ablation\\seed_43\\E\\best.pt",
+      "checkpoint_sha256": "2cce1cefff79917d44f8b703ba247d3a012d7b692543830e78b4fbee4b55cb5b",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\ablation\\seed_43\\E"
+    },
+    {
+      "relative_run": "ablation\\seed_43\\F",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\ablation\\seed_43\\F\\best.pt",
+      "checkpoint_sha256": "93e1147bfc238c06f6df0271ff9d81c7f2b8d6f008a16e5f0d0db62e39390922",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\ablation\\seed_43\\F"
+    },
+    {
+      "relative_run": "ablation\\seed_43\\G",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\ablation\\seed_43\\G\\best.pt",
+      "checkpoint_sha256": "3b4822351c1b2cfc843b558b95b83ca68e41bc7af5ef85f42f11c5ccf98a21f9",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\ablation\\seed_43\\G"
+    },
+    {
+      "relative_run": "ablation\\seed_43\\H",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\ablation\\seed_43\\H\\best.pt",
+      "checkpoint_sha256": "84a07b70fc24cced299e4dc407f76217fbcab7037969e7a9622b319dd5b44ff9",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\ablation\\seed_43\\H"
+    },
+    {
+      "relative_run": "ablation\\seed_44\\B",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\ablation\\seed_44\\B\\best.pt",
+      "checkpoint_sha256": "82b66565861503c57d6600d79b052c0bdce6e43193ad3113fdad72d5e193f8f4",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\ablation\\seed_44\\B"
+    },
+    {
+      "relative_run": "ablation\\seed_44\\C",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\ablation\\seed_44\\C\\best.pt",
+      "checkpoint_sha256": "2abb843f20e16c48456453fc7ac35c2ae03b0a580b6ef28d6e88b5b3355ef8b0",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\ablation\\seed_44\\C"
+    },
+    {
+      "relative_run": "ablation\\seed_44\\D",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\ablation\\seed_44\\D\\best.pt",
+      "checkpoint_sha256": "0f311bb7e16ccc221321d78ee4733e8b96b12d1f9740670643858a8d4c234a79",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\ablation\\seed_44\\D"
+    },
+    {
+      "relative_run": "ablation\\seed_44\\E",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\ablation\\seed_44\\E\\best.pt",
+      "checkpoint_sha256": "d5791148b9b3216a23cf791d681a28276983193c1d6de01edd8d6be75301aa54",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\ablation\\seed_44\\E"
+    },
+    {
+      "relative_run": "ablation\\seed_44\\F",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\ablation\\seed_44\\F\\best.pt",
+      "checkpoint_sha256": "f256f8052aab9f7c6b0726b5eb73cd74832697bec8549d4128df242afff83eef",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\ablation\\seed_44\\F"
+    },
+    {
+      "relative_run": "ablation\\seed_44\\G",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\ablation\\seed_44\\G\\best.pt",
+      "checkpoint_sha256": "6d95cecf3f0b0d13b94adce736ba99ae51d447270e72ecec85beeb5f785e6671",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\ablation\\seed_44\\G"
+    },
+    {
+      "relative_run": "ablation\\seed_44\\H",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\ablation\\seed_44\\H\\best.pt",
+      "checkpoint_sha256": "21e66d1d3d0d6ca84096f23929fb7a66b4d6ed591e35047b6a0bc4eef1726317",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\ablation\\seed_44\\H"
+    },
+    {
+      "relative_run": "confirm\\S06\\seed_43",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\confirm\\S06\\seed_43\\best.pt",
+      "checkpoint_sha256": "87cd00e5ee7365c472bb3107ac30e188d3b4cc52b8d3de196bee160181ca4289",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\confirm\\S06\\seed_43"
+    },
+    {
+      "relative_run": "confirm\\S06\\seed_44",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\confirm\\S06\\seed_44\\best.pt",
+      "checkpoint_sha256": "e5fd15a36ddff867ff6215f5659088a8ca66441dae057886e7227dab0caeb8ed",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\confirm\\S06\\seed_44"
+    },
+    {
+      "relative_run": "confirm\\S11\\seed_43",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\confirm\\S11\\seed_43\\best.pt",
+      "checkpoint_sha256": "2bdced135c7e6c1e35d7cac734315eb6ef573891bf21a0532d0f68edb0993df3",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\confirm\\S11\\seed_43"
+    },
+    {
+      "relative_run": "confirm\\S11\\seed_44",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\confirm\\S11\\seed_44\\best.pt",
+      "checkpoint_sha256": "4c7f776ecf72b1cc5a32470411f3cbca0f194fbd0dbc727ec73cbc32b9004d5a",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\confirm\\S11\\seed_44"
+    },
+    {
+      "relative_run": "consistency\\T01\\seed_42",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\consistency\\T01\\seed_42\\best.pt",
+      "checkpoint_sha256": "bed70671f4572ac669d689ccbd5759356a7590dd2040c17bbc3024f183ebf6a7",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\consistency\\T01\\seed_42"
+    },
+    {
+      "relative_run": "consistency\\T02\\seed_42",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\consistency\\T02\\seed_42\\best.pt",
+      "checkpoint_sha256": "b584f26bafd3826e70638f9aa577e4f492fca349cd94aae5afc12f51de0b9f87",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\consistency\\T02\\seed_42"
+    },
+    {
+      "relative_run": "consistency\\T03\\seed_42",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\consistency\\T03\\seed_42\\best.pt",
+      "checkpoint_sha256": "81c6cf08e4923ba2b0774e3368ac6a5cd54b2a9170dad7422c8562c5af2c3606",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\consistency\\T03\\seed_42"
+    },
+    {
+      "relative_run": "consistency\\T03\\seed_43",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\consistency\\T03\\seed_43\\best.pt",
+      "checkpoint_sha256": "a7154f458403d03d2a7bcc39990fc72bbfcfb9d8b59083d6aef72282ec0419b4",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\consistency\\T03\\seed_43"
+    },
+    {
+      "relative_run": "consistency\\T03\\seed_44",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\consistency\\T03\\seed_44\\best.pt",
+      "checkpoint_sha256": "38d425a4214a54467b5075b6c5785d0fd9a36f20f9d09fa3bb1201b0ca2bfc6b",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\consistency\\T03\\seed_44"
+    },
+    {
+      "relative_run": "consistency_control\\seed_42",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\consistency_control\\seed_42\\best.pt",
+      "checkpoint_sha256": "caabf98e721347425dd36ac1955c92b3256c02216f3644f148990a58d8e6ba2b",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\consistency_control\\seed_42"
+    },
+    {
+      "relative_run": "consistency_control\\seed_43",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\consistency_control\\seed_43\\best.pt",
+      "checkpoint_sha256": "62409b065ebfc97ac21588dd9b429767d2554b7d8adfcdad34b1d685f3ca0795",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\consistency_control\\seed_43"
+    },
+    {
+      "relative_run": "consistency_control\\seed_44",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\consistency_control\\seed_44\\best.pt",
+      "checkpoint_sha256": "3102d810048d5bdc8a105dc0bce57457410beca3da0d1c63fbe15f2ed8e99400",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\consistency_control\\seed_44"
+    },
+    {
+      "relative_run": "screen\\S01",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\screen\\S01\\best.pt",
+      "checkpoint_sha256": "db30eabe7cb366b409eb730046d32f38bfe7f3c5cd7d5caa6b4353297f462bdb",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\screen\\S01"
+    },
+    {
+      "relative_run": "screen\\S02",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\screen\\S02\\best.pt",
+      "checkpoint_sha256": "8f3fd30727ce858cc23faf4396543147c1a06f35ad4abbeefed0531cb961f05a",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\screen\\S02"
+    },
+    {
+      "relative_run": "screen\\S03",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\screen\\S03\\best.pt",
+      "checkpoint_sha256": "47b89411f1a4572b5a8d9057e0f1b1b496fd588c64d100ab781f3cbb65953ba2",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\screen\\S03"
+    },
+    {
+      "relative_run": "screen\\S04",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\screen\\S04\\best.pt",
+      "checkpoint_sha256": "e6ced5eb371de157432bce655dad644ac1cce0dff1a8d14ccf68cf4502dfc4ee",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\screen\\S04"
+    },
+    {
+      "relative_run": "screen\\S05",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\screen\\S05\\best.pt",
+      "checkpoint_sha256": "d848372b431e59799adf181bcfbbae03a1fc1fd7260d773157635a24c60e29de",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\screen\\S05"
+    },
+    {
+      "relative_run": "screen\\S06",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\screen\\S06\\best.pt",
+      "checkpoint_sha256": "86be95d816df010a4d02dfbd0e17363fd6de17a55dced4d39a79641f9670e4ab",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\screen\\S06"
+    },
+    {
+      "relative_run": "screen\\S07",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\screen\\S07\\best.pt",
+      "checkpoint_sha256": "9daa4ea0f48f0494e7ceae7f072d4ae19b861469e67da52ad7bddbd267a800cf",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\screen\\S07"
+    },
+    {
+      "relative_run": "screen\\S08",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\screen\\S08\\best.pt",
+      "checkpoint_sha256": "d29769cea6f211a75f5ba159a6e3c7495380dfd0f8fb5812df2edfceae0f5802",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\screen\\S08"
+    },
+    {
+      "relative_run": "screen\\S09",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\screen\\S09\\best.pt",
+      "checkpoint_sha256": "62da6a355b58ba5366942cd7f65ace33532bf815a271e86be2e4047ff9600bf8",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\screen\\S09"
+    },
+    {
+      "relative_run": "screen\\S10",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\screen\\S10\\best.pt",
+      "checkpoint_sha256": "86b9800414ae92bb449973ff8510c91fdbd027dbe700fbee3b3a145947118072",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\screen\\S10"
+    },
+    {
+      "relative_run": "screen\\S11",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\screen\\S11\\best.pt",
+      "checkpoint_sha256": "24fbe70960c8bcd291cec4263697db4b8e5c41d861035a69bc84fb72a6fbe723",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\screen\\S11"
+    },
+    {
+      "relative_run": "screen\\S12",
+      "checkpoint_path": "D:\\CodexTaskCache\\lab3-search-20261217\\screen\\S12\\best.pt",
+      "checkpoint_sha256": "8d636daa0289369e4125a78168ddab34ccb0b3da2a3bfdd7ca296a5435c1eb10",
+      "local_evidence": "C:\\Users\\gyc\\Documents\\ChatGPT\\神经网络实验三\\rebuild\\search_results\\run_records\\screen\\S12"
+    }
+  ],
+  "run_count": 45,
+  "large_checkpoint_policy": "Original checkpoints on D drive; selected architecture checkpoint copied to local selected folder",
+  "source_hashes": {
+    "archive_search_records.py": "321072c66beaed18257577398be9c4794445e9597a1e9b602fc9a5496a0cadd3",
+    "consistency_control.py": "fcf0be03450a3bc2d6aa6fccef612e8bafe35fb6ca70f4b55acf17f58636f65b",
+    "consistency_study.py": "6062288d55c3b26ee65a5308284a4c071112640db4c0c4cf0a1f7a7e206ea5a5",
+    "data.py": "dacf60a2b77dc8a8a0374d9cacb36c71cfe8f8f616b5315b57f2dcd73374cf58",
+    "lexical_diagnostic.py": "f6220ba3f872fd2612881b1266f674fc61184926bcda92b932e3f9e2616695d2",
+    "model.py": "0351ff3a2b71cb08f51fadcf81a2378107788dc918a2a4d5d6bc37f6d3f4d7ca",
+    "search.py": "d5c252469a3dbf19253b0532469d3dd02a7f431fefdb78d03edaf7f126cbac7b",
+    "search_model.py": "9e282a2214cb0cdad5979b2b20b4f63ae20e2030291d446ca613e34c950f6295",
+    "search_report.py": "31436c192c36d210c913bd918181ef88294ea40c261574a161f681fe8e3e70c2",
+    "summarize.py": "42c23d64ddf523dc50e522eafd3a058863151c5d8aa2bf76fd09ac0e03d2f7ee",
+    "summarize_search_round.py": "98fadf1f3f6e7c5955ef255c03200ff9bbb5bca695e9b9da7038fbc8c66b1f7c",
+    "train.py": "1a04d034d2cb03b9946b5084e853c10c882040214b4c5ce3787c8cce210e7cec",
+    "verify.py": "690e34fbb5e6daba75730be44446bf88305755ec92bcd450c4f5d3d5c7e172f3",
+    "verify_search.py": "ba2e76fbb1e1c50fca8cc82477891059a706da0c72f0b8599cd234d5a4a6889a"
+  }
+}

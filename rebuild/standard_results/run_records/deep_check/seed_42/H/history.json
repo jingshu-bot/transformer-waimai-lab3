@@ -1,0 +1,80 @@
+[
+  {
+    "epoch": 1,
+    "train_objective": 15.006434015452077,
+    "val_accuracy": 0.6733500417710944,
+    "val_precision": 0.5714285714285714,
+    "val_recall": 0.08020050125313283,
+    "val_f1": 0.14065934065934066,
+    "val_macro_f1": 0.4695045027174991,
+    "val_loss": 3.9479799270629883,
+    "preclip_gradient_mean": 13635.2080078125,
+    "preclip_gradient_max": 63644.078125,
+    "clipped_fraction": 1.0
+  },
+  {
+    "epoch": 2,
+    "train_objective": 13.763243239716015,
+    "val_accuracy": 0.6666666666666666,
+    "val_precision": 0.0,
+    "val_recall": 0.0,
+    "val_f1": 0.0,
+    "val_macro_f1": 0.4,
+    "val_loss": 10.887539863586426,
+    "preclip_gradient_mean": 22212.888671875,
+    "preclip_gradient_max": 389327.8125,
+    "clipped_fraction": 1.0
+  },
+  {
+    "epoch": 3,
+    "train_objective": 19.726224812069326,
+    "val_accuracy": 0.3333333333333333,
+    "val_precision": 0.3333333333333333,
+    "val_recall": 1.0,
+    "val_f1": 0.5,
+    "val_macro_f1": 0.25,
+    "val_loss": 25.437177658081055,
+    "preclip_gradient_mean": 22621.29296875,
+    "preclip_gradient_max": 279600.34375,
+    "clipped_fraction": 1.0
+  },
+  {
+    "epoch": 4,
+    "train_objective": 19.487267370536646,
+    "val_accuracy": 0.6666666666666666,
+    "val_precision": 0.0,
+    "val_recall": 0.0,
+    "val_f1": 0.0,
+    "val_macro_f1": 0.4,
+    "val_loss": 8.730217933654785,
+    "preclip_gradient_mean": 27153.720703125,
+    "preclip_gradient_max": 455509.9375,
+    "clipped_fraction": 1.0
+  },
+  {
+    "epoch": 5,
+    "train_objective": 16.64039008665692,
+    "val_accuracy": 0.39849624060150374,
+    "val_precision": 0.34786729857819904,
+    "val_recall": 0.9197994987468672,
+    "val_f1": 0.5048143053645117,
+    "val_macro_f1": 0.3694284292780005,
+    "val_loss": 4.124984264373779,
+    "preclip_gradient_mean": 70120.6640625,
+    "preclip_gradient_max": 3096680.75,
+    "clipped_fraction": 1.0
+  },
+  {
+    "epoch": 6,
+    "train_objective": 15.523494596993109,
+    "val_accuracy": 0.39264828738512947,
+    "val_precision": 0.3449905482041588,
+    "val_recall": 0.9147869674185464,
+    "val_f1": 0.5010295126973233,
+    "val_macro_f1": 0.36257452155677267,
+    "val_loss": 2.7662415504455566,
+    "preclip_gradient_mean": 62735.48046875,
+    "preclip_gradient_max": 2343491.75,
+    "clipped_fraction": 1.0
+  }
+]

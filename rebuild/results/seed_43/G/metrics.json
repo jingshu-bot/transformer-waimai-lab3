@@ -1,0 +1,50 @@
+{
+  "config": {
+    "width": 128,
+    "heads": 4,
+    "ff_width": 256,
+    "layers": 4,
+    "dropout": 0.1,
+    "positional": true,
+    "position_scale": 0.1,
+    "residual": false,
+    "normalization": true,
+    "optimizer": "AdamW",
+    "weight_decay": 0.01,
+    "learning_rate": 0.0003,
+    "label_smoothing": 0.1,
+    "batch_size": 128,
+    "max_len": 40,
+    "max_epochs": 30,
+    "patience": 5,
+    "warmup_fraction": 0.05,
+    "gradient_clip": 1.0,
+    "seed": 43
+  },
+  "validation": {
+    "accuracy": 0.8964076858813701,
+    "precision": 0.8726287262872628,
+    "recall": 0.8070175438596491,
+    "f1": 0.8385416666666666,
+    "macro_f1": 0.8811404520295203,
+    "confusion_matrix": [
+      [
+        751,
+        47
+      ],
+      [
+        77,
+        322
+      ]
+    ],
+    "loss": 0.2994016110897064
+  },
+  "best_epoch": 2,
+  "epochs_completed": 7,
+  "updates": 525,
+  "parameter_count": 1063426,
+  "shared_initial_hash": "def7e0212647d6216064ecd3262601e4272af48c6e294a6c07332e538825916d",
+  "fingerprint": "f5e2ecdea80ffc9cdb34cccbf6bb2d1dac50a8afc236702ea28c2bed973ccb0a",
+  "training_seconds": 6.0762819000010495,
+  "test_evaluated": false
+}

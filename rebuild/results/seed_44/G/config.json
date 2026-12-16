@@ -1,0 +1,22 @@
+{
+  "width": 128,
+  "heads": 4,
+  "ff_width": 256,
+  "layers": 4,
+  "dropout": 0.1,
+  "positional": true,
+  "position_scale": 0.1,
+  "residual": false,
+  "normalization": true,
+  "optimizer": "AdamW",
+  "weight_decay": 0.01,
+  "learning_rate": 0.0003,
+  "label_smoothing": 0.1,
+  "batch_size": 128,
+  "max_len": 40,
+  "max_epochs": 30,
+  "patience": 5,
+  "warmup_fraction": 0.05,
+  "gradient_clip": 1.0,
+  "seed": 44
+}

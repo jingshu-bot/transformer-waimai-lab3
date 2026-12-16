@@ -1,0 +1,163 @@
+{
+  "runs": [
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\depth\\layers_2\\seed_42",
+      "checkpoint_sha256": "18287ef312f093fe52a37e6be039a9ba59f38f657d092a7f09740fb85a09d22f"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\depth\\layers_2\\seed_43",
+      "checkpoint_sha256": "4564628ad584616b1a8cfc8dc45b8acb07b6d30bf184ef954e63d5ba9926057c"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\depth\\layers_2\\seed_44",
+      "checkpoint_sha256": "e06c55d8064ebc3d42d9215bc27685a4613f222049ee63dc2b6ec0b1abab2bea"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\depth\\layers_6\\seed_42",
+      "checkpoint_sha256": "27740b7661a362e1b07e741bd10fa4752f537dc39d17b687bf41ef33fa405210"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\depth\\layers_6\\seed_43",
+      "checkpoint_sha256": "7d7bbd89a0825a6d6b07f4f00fe2346db086feffb3460bd38ea8e42695a5734d"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\depth\\layers_6\\seed_44",
+      "checkpoint_sha256": "765cb73607144168346bc3fa5fe697c238c6dd97a519f95a46647dade54e542e"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\ablations\\seed_42\\B",
+      "checkpoint_sha256": "708b8bdfcf7860225e8fa6e4d748d61cd136c777713cd4a3f51baeab797685b5"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\ablations\\seed_42\\C",
+      "checkpoint_sha256": "578aa2998d0bd416e35782adbe6267e819aaee2b5462b8eae7fb30dbc6d3ee31"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\ablations\\seed_42\\D",
+      "checkpoint_sha256": "dc8f2e0e72b1460a1b96a031a34e93c1488c6716e195def2109e38994ca311d1"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\ablations\\seed_42\\E",
+      "checkpoint_sha256": "9b2d6c8760bc5f1a474d1b991da69651b20cb3415f2c26d36cd467ce1455942b"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\ablations\\seed_42\\F",
+      "checkpoint_sha256": "db2543f8b199efe06b11dae983c42f2dea5601045e974945b1bb8acb04de86a2"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\ablations\\seed_42\\G",
+      "checkpoint_sha256": "b84f5baf058818dbfcf508987a167cc693c1492e3b504901941ff884df05b975"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\ablations\\seed_42\\H",
+      "checkpoint_sha256": "6550aff506a33e54b4b2626f69dd5696c9b7b6b7de19ba73bdbdd09ef0c5844e"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\ablations\\seed_43\\B",
+      "checkpoint_sha256": "0b95df8cce3bb6e572ad29fa4251e8ea05a206d94e1bd63b4763704388bafaa2"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\ablations\\seed_43\\C",
+      "checkpoint_sha256": "33d14a0307a0bdbfb728087aa1f10740587a3850cf12706d56d82a02ebb43f6c"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\ablations\\seed_43\\D",
+      "checkpoint_sha256": "9e3c65c1285497c8b01f4fe64833fcd1b946c4ed43f241a08b1e80f99632373b"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\ablations\\seed_43\\E",
+      "checkpoint_sha256": "cb2db479ac0b7cb6bf66cac64d2c5b13d11b9c8cb462f9f28221934f45b017ac"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\ablations\\seed_43\\F",
+      "checkpoint_sha256": "1929c9737e7574c4619e9e7268df29358a111eea321a9b86e654a1c10ce50d58"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\ablations\\seed_43\\G",
+      "checkpoint_sha256": "47046335a2312b5e44e09ce027ea79f0d1317ffd37375581b7481565c4902a63"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\ablations\\seed_43\\H",
+      "checkpoint_sha256": "fb92855a55b8ce7e62086c38fb076a458a22ff13661b0daf05b8c499364f76ea"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\ablations\\seed_44\\B",
+      "checkpoint_sha256": "169601a8ab4025eb893d4ddb1d460b37065243f42ec01d7193d948db5ddf09c4"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\ablations\\seed_44\\C",
+      "checkpoint_sha256": "0374becdb8a069ce9516e8ad5ebf00aa27d4c56b242120c0099b565a58511dff"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\ablations\\seed_44\\D",
+      "checkpoint_sha256": "1c353e9ea0cf3308bed0afa3f4eb592f68ef5b0109ccbbb79a24b434b6d9dce6"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\ablations\\seed_44\\E",
+      "checkpoint_sha256": "4bc8056376e01b6921c73fbdc205f3a351c5bcec10278428f1a9c6ce0dcf5faf"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\ablations\\seed_44\\F",
+      "checkpoint_sha256": "12271eea4070bcbde4c075b6465814b90d8dda007d905a9614ff3becc8d65edc"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\ablations\\seed_44\\G",
+      "checkpoint_sha256": "6767d4740b3cd9e31ecf61f443ecb0087aab70a744af5be4dae975ac8b484a71"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\ablations\\seed_44\\H",
+      "checkpoint_sha256": "c5c11f2d51b58bb59560201d54ad017417d5489055d40b8c1118728d08d837fe"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\deep_check\\seed_42\\E",
+      "checkpoint_sha256": "d3a37d463c153ea1d48dcc453fe9d7a7f0fde723a95addad4008c8d266acb479"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\deep_check\\seed_42\\F",
+      "checkpoint_sha256": "4921a389d778e0bc9070ac0fbe72794867da61389901d617d38aa40e5fb88897"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\deep_check\\seed_42\\G",
+      "checkpoint_sha256": "2990f9d0279fa18b88c1188d87e42bcea90ac39917349c0e92890c2f71763dd7"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\deep_check\\seed_42\\H",
+      "checkpoint_sha256": "e69a6faa6fb51a4e9599633a6ec148f8add9dd5f18c9cad0de9cf10acac7b7ef"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\deep_check\\seed_43\\E",
+      "checkpoint_sha256": "170c5b53883544a6224fc4f35542acbbd47f475673348d1d6b098bb8c0873942"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\deep_check\\seed_43\\F",
+      "checkpoint_sha256": "2ed1159ebfc04bb90713435c8984051e0be460c3295ab969227c10b8b7a8bc20"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\deep_check\\seed_43\\G",
+      "checkpoint_sha256": "3ebb1152af38f35444024ed207ce2c4479f4344d510fed8c9db3ca880a395de7"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\deep_check\\seed_43\\H",
+      "checkpoint_sha256": "fe67a4e259418d7af12ce35d3c96649e53428547b46ea1566d1970c4b9ec5b9d"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\deep_check\\seed_44\\E",
+      "checkpoint_sha256": "2db6ccb1393ea954e14b08d65573f39c66fd36779b2a3874bc725c6f417b2fa1"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\deep_check\\seed_44\\F",
+      "checkpoint_sha256": "a74dea7c76eb59a65f3a54747b87c937751ae3eae35f51e22299e6e45c0aa0ef"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\deep_check\\seed_44\\G",
+      "checkpoint_sha256": "fae3e63d9a72a2d0719c5f00bdf0274e9d54356ea9a6dd9a03d7f5acb0694049"
+    },
+    {
+      "folder": "D:\\CodexTaskCache\\lab3-standard-20261217\\deep_check\\seed_44\\H",
+      "checkpoint_sha256": "b1efd8d74e39ef195f66073a515969ec3b014b915922d63f37d253096d9006a6"
+    }
+  ],
+  "training_runs": 39,
+  "local_evidence": "run_records",
+  "checkpoint_root": "D:\\CodexTaskCache\\lab3-standard-20261217"
+}

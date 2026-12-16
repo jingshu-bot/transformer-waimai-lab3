@@ -1,0 +1,37 @@
+{
+  "architecture_search_new_runs": 37,
+  "consistency_new_runs": 8,
+  "total_new_trainings": 45,
+  "consistency": [
+    {
+      "kind": "control",
+      "accuracy_mean": 0.899192425508215,
+      "accuracy_std": 0.0029339052500285834,
+      "recall_mean": 0.8270676691729323,
+      "recall_std": 0.008681958935182343,
+      "macro_f1_mean": 0.8853235622069925,
+      "macro_f1_std": 0.002606309956684854,
+      "loss_mean": 0.28547465801239014,
+      "loss_std": 0.022986119396682502
+    },
+    {
+      "kind": "consistency_ema",
+      "accuracy_mean": 0.9003063213589529,
+      "accuracy_std": 0.0019293242078182982,
+      "recall_mean": 0.8170426065162908,
+      "recall_std": 0.006630955666828569,
+      "macro_f1_mean": 0.8858712219155246,
+      "macro_f1_std": 0.0023183871119075517,
+      "loss_mean": 0.2731809715429942,
+      "loss_std": 0.006410984464429149
+    }
+  ],
+  "consistency_paired_deltas_pp": [
+    0.47897342740655935,
+    -0.21112974747279356,
+    -0.10354576737413579
+  ],
+  "targets_achieved": false,
+  "test_evaluated": false,
+  "full_logs_and_weights": "D:/CodexTaskCache/lab3-search-20261217"
+}

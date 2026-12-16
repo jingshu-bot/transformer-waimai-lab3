@@ -1,0 +1,34 @@
+[
+  {
+    "model": "Character TF-IDF + LogisticRegression",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "train_only_fit": true,
+    "input": "Full original review; no 40-token truncation; not a matched Transformer ablation",
+    "features": 19144,
+    "accuracy": 0.899749373433584,
+    "precision": 0.9067055393586005,
+    "recall": 0.7794486215538847,
+    "f1": 0.8382749326145552,
+    "macro_f1": 0.8828178537164786,
+    "test_evaluated": false
+  },
+  {
+    "model": "Character TF-IDF + LogisticRegression",
+    "ngram_range": [
+      2,
+      3
+    ],
+    "train_only_fit": true,
+    "input": "Full original review; no 40-token truncation; not a matched Transformer ablation",
+    "features": 30000,
+    "accuracy": 0.8872180451127819,
+    "precision": 0.9049079754601227,
+    "recall": 0.7393483709273183,
+    "f1": 0.8137931034482758,
+    "macro_f1": 0.8664531724551146,
+    "test_evaluated": false
+  }
+]
